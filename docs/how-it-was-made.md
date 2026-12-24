@@ -53,6 +53,12 @@ script also filled the inventory to check the item lists. Neither is part of the
 A separate scan looked for Japanese text the game could still reach. It found 16 short lines that the first
 extraction had missed, such as Yes/No choices and save prompts. They are translated now.
 
+Later, a test script ran the scenes of all 48 story, arena and EX stage maps one after another: openings, events, town
+visits and endings, with each condition forced both ways. The Japanese game ran the same scenes, and both versions
+carried out the same script commands in the same order. This showed 3,949 of the 4,022 text boxes, and the AI looked
+through screenshots of them. It is not the same as playing: no battles were fought, and the scenes did not follow from
+one another as they do in the real game.
+
 ### 6. A second pass
 
 The AI then read the whole English text again next to the Japanese. No line needed retranslating for its meaning. The
@@ -76,6 +82,9 @@ still the AI checking its own work, not a review by a person. It also turned up 
   that line and so overwrote the commands in two scenes, both where you find a ring. In the emulator the first one
   froze. The entry is gone, the scene now runs as it does in the Japanese game, and a check of every pointer found no
   other case.
+
+- When you receive an item, its icon covered the word "Got". The Japanese line starts with a gap for the icon, and the
+  translation had dropped it. The scene test showed this, and the gap is back in all six messages of that kind.
 
 ## Doing it again
 

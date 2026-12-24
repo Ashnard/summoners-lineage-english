@@ -27,8 +27,8 @@ If the patcher rejects your ROM, it is a different or modified copy. Compare it 
 | | Japanese original | Patched |
 |---|---|---|
 | Size | 8,388,608 bytes | 16,777,216 bytes |
-| CRC32 | `9C534023` | `1B805442` |
-| SHA-1 | `c7bda17313fdef597ccec98502e71c7e61281c9b` | `292901cb44e3ba5e35c44d34204595a6f9fda6a3` |
+| CRC32 | `9C534023` | `29EDF686` |
+| SHA-1 | `c7bda17313fdef597ccec98502e71c7e61281c9b` | `e57819edd52c41486fc5b292ea2ff8635bd67089` |
 
 Start a new game: saves from the Japanese version have not been tested. When you update, patch the original Japanese ROM
 again, not an already patched one.
@@ -44,7 +44,8 @@ again, not an already patched one.
 | Logo, chapter cards, banners and other graphics | Redrawn in English |
 | Name entry | English keyboard, up to 6 letters |
 | Opening, start of the first map, a versus battle, saving and loading | Tested |
-| Later story | Openings of 8 more maps tested, up to the final battle; the rest not played |
+| Story, arena and EX stage scenes | All 48 maps run by a test script, showing 98% of the text boxes; no freezes caused by the translation |
+| Playing the maps through from start to end | Not done |
 | Item lists and fusing | Tested |
 | Evolving a unit; the "SUCCESS" and "DEFEAT!" banners | Translated, not seen in the game yet |
 | Two-system versus and trading | Not tested |
