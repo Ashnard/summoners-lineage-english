@@ -66,8 +66,9 @@ def _is_jp(s, ratio=0.25):
 # Script opcodes followed by a text pointer.
 TEXT_OPS = {0x22, 0x25, 0x26, 0x37, 0x38}
 SCRIPT = (0x2B1500, 0x319000)
-# Choices, nameplates and one line that follow other opcodes, so the scan above misses them.
-SCRIPT_EXTRA = (0x2B1CA2, 0x2B1CBA, 0x2B1CC0, 0x2B2326, 0x2B575A, 0x2CDFCC, 0x2D3EEC, 0x2D3F08, 0x2D3F0E)
+# Choices and nameplates that follow other opcodes, so the scan above misses them. 0x2B2326 looks like
+# another one but isn't: the bytes 26 23 2B 08 at 0x2B7A4B and 0x301C36 are opcodes, not a pointer.
+SCRIPT_EXTRA = (0x2B1CA2, 0x2B1CBA, 0x2B1CC0, 0x2B575A, 0x2CDFCC, 0x2D3EEC, 0x2D3F08, 0x2D3F0E)
 CONDITIONS = (0x305C00, 0x316200)
 
 # group, first record, stride, count, [(field offset, field name)]

@@ -1,6 +1,6 @@
-2BE650	Got the <8C>Summon Ring<8F> <8C>Monk Ring<8F>!<E>
+2BE650	Got a <8C>Summon Ring<8F>: <8C>Monk Ring<8F>!<E>
 2BE684	<8B>Wizard<8F> <8B><99><8F> joined the party!<E>
-2BE6B6	Got the <8C>Summon Ring<8F> <8C>Wizard Ring<8F>!<E>
+2BE6B6	Got a <8C>Summon Ring<8F>: <8C>Wizard Ring<8F>!<E>
 2BE9D0	If you folks are going into the forest, watch yourselves.<P>The fairies living in there are all worked up about something.<E>
 2BEA30	Weren't they like that before?<E>
 2BEA56	Just before you came, a wounded man went in there, heading for the <8B>World Tree<8F>.<P>The fairies seem to have been in an uproar ever since.<E>
@@ -17,7 +17,7 @@
 2BEDA8	Oh, that's right!<P>Sorry, sorry. You're so much like a human that it completely slipped my mind.<E>
 2BEDFA	Hey! Don't forget!<E>
 2BEE16	All right, I'll be sure to remember.<E>
-2BEE38	It's not often we see travellers here. What brings you to this forest?<E>
+2BEE38	It's not often we see travelers here. What brings you to this forest?<E>
 2BEE82	We're after a man.<P>His name is <8B>Zex<8F>. Have you seen him?<E>
 2BEED4	I saw someone dressed like a <8B>swordsman<8F> going toward the <8B>World Tree<8F>. Could that be him?<E>
 2BEF30	A <8B>swordsman<8F>? No, I don't think so.<E>
@@ -64,7 +64,7 @@
 2BFBF8	Now, now, you two...<E>
 2BFC14	Oh, dear. I can see this is going to be hard work.<E>
 2BFC36	<8B>Witch<8F> <8B><9A><8F> joined the party!<E>
-2BFC66	Got the <8C>Summon Ring<8F> <8C>Witch Ring<8F>!<E>
+2BFC66	Got a <8C>Summon Ring<8F>: <8C>Witch Ring<8F>!<E>
 2BFC9C	About where to go next... How about <8B>Venezia<8F>?<P>It's where I was born, and it's a <8B>trading city<8F> where people from many countries come and go.<P>I think we could pick up news from all over...<E>
 2BFD58	Good point. We could use some information, so that might be just the place...<P>All right, let's head for Venezia.<E>
 2BFF70	<8B><90><8F>, be careful!! There are more enemies now!<E>
@@ -113,19 +113,19 @@
 2C0DAA	Thank you. You saved me.<E>
 2C0DD8	Huh? Are you... a girl?<E>
 2C0DFE	No, I'm a man. People often make that mistake.<E>
-2C0E34	My name is <8B><97><8F>. I'm travelling in search of someone.<E>
+2C0E34	My name is <8B><97><8F>. I'm traveling in search of someone.<E>
 2C0E6A	Oh, I'm sorry. It's just that you have such fine features.<E>
 2C0E9E	I'm <8B><90><8F>, and this is <8B>Macaron<8F>.<P>Does the person you're looking for live around here?<E>
 2C0EFC	No... Unfortunately, he wasn't here.<E>
 2C0F28	I came because I heard a rumor that <8B>he<8F> was collecting <8C>Spirit Rings<8F>...<E>
 2C0F7E	What!? You mean the ring enshrined here is a <8C>Spirit Ring<8F>!?<E>
 2C0FBE	Yes. As you'd expect from that fight, it's the <8C>Sylph Ring<8F>, which is said to summon <8B>Sylph<8F>...<P>Are you looking for it too?<E>
-2C1036	Yes. I'm travelling in search of the <8C>Summon Rings<8F> so that I can study the art of <8C>summoning<8F>.<P>But I never imagined the <8C>ring<8F> here would be a <8C>Spirit Ring<8F>, one that already has a pact with a <8B>spirit<8F>...<P>I really need the <8C>Spirit Rings<8F> for my research into <8C>summoning<8F>.<P>If it's all right with you, could you let me have that <8C>ring<8F>?<E>
+2C1036	Yes. I'm traveling in search of the <8C>Summon Rings<8F> so that I can study the art of <8C>summoning<8F>.<P>But I never imagined the <8C>ring<8F> here would be a <8C>Spirit Ring<8F>, one that already has a pact with a <8B>spirit<8F>...<P>I really need the <8C>Spirit Rings<8F> for my research into <8C>summoning<8F>.<P>If it's all right with you, could you let me have that <8C>ring<8F>?<E>
 2C116E	Hmm...<P>It's true that I have no interest in the <8C>ring<8F> itself.<P>But I could probably use it to lure <8B>him<8F> out, so I'd rather not part with it...<E>
-2C1208	In that case, why don't you travel with us for a while?<P>It'd be safer than travelling alone, wouldn't it?<P>Once you find who you're looking for, <8B><97><8F>, you won't need the <8C>Spirit Ring<8F> any more,<P>so <8B><90><8F> can have it after that, right?<E>
+2C1208	In that case, why don't you travel with us for a while?<P>It'd be safer than traveling alone, wouldn't it?<P>Once you find who you're looking for, <8B><97><8F>, you won't need the <8C>Spirit Ring<8F> anymore,<P>so <8B><90><8F> can have it after that, right?<E>
 2C12E8	I don't mind, but the man I'm looking for is the one who killed my parents...<P>And he's very strong. Are you sure about this?<E>
 2C1364	Yes, it's fine. We're looking for someone on our travels too,<P>so I think we can help you.<E>
-2C13C6	Is that so? That would be a great help. Then I look forward to travelling with you.<E>
+2C13C6	Is that so? That would be a great help. Then I look forward to traveling with you.<E>
 2C1408	So do we.<E>
 2C1418	If the person you're after is looking for the <8C>Spirit Rings<8F>, <8B><97><8F>,<P>then we should run into him if we go after the <8C>rings<8F>, right?<P>Do you know where any other <8C>Spirit Rings<8F> are?<E>
 2C14DE	Besides this one, I've heard there's another in the <8B>Eroded Cavern<8F>.<P>They say the <8C>Undine Ring<8F> is enshrined in the <8B>Eroded Cavern<8F>.<P>I couldn't find out anything about the other <8C>rings<8F>.<E>

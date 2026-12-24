@@ -50,8 +50,15 @@ screenshots. What that covered, and what it did not, is listed in the [README](.
 To see later chapters without playing up to them, test copies of the game were made that start on a later map. A test
 script also filled the inventory to check the item lists. Neither is part of the patch.
 
-A separate scan looked for Japanese text the game could still reach. It found 17 short lines that the first
+A separate scan looked for Japanese text the game could still reach. It found 16 short lines that the first
 extraction had missed, such as Yes/No choices and save prompts. They are translated now.
+
+### 6. A second pass
+
+The AI then read the whole English text again next to the Japanese. No line needed retranslating for its meaning. The
+changes were small: one spelling style throughout, a time-travel spell that did not quite read backwards in English,
+a few stiff or wrong words, and class names in the class-change hints that did not match the class list. This was
+still the AI checking its own work, not a review by a person. It also turned up the false pointer described below.
 
 ## What went wrong on the way
 
@@ -65,6 +72,10 @@ extraction had missed, such as Yes/No choices and save prompts. They are transla
   every uncompressed picture stored with its size.
 - Unit lists showed garbage, because they use a second, smaller font with its own drawing code. They now use the new
   letters, and some class and terrain names were shortened to fit.
+- Four bytes of script commands happened to look like a pointer to a line of text, in two places. The build "moved"
+  that line and so overwrote the commands in two scenes, both where you find a ring. In the emulator the first one
+  froze. The entry is gone, the scene now runs as it does in the Japanese game, and a check of every pointer found no
+  other case.
 
 ## Doing it again
 

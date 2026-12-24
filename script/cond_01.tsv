@@ -5,7 +5,7 @@
 305E90	Lv 10+:\nRapierer
 305EC0	Use Topaz:\nSword Dancer
 305F90	Use Hematite:\nCentaur
-305FC0	Lv 10+ &\nUse Mark of Strength:\nGiant Scorpion
+305FC0	Lv 10+ &\nUse Mark of Strength:\nBig Scorpion
 306140	Use Peridot:\nCherubim
 306170	Use Onyx:\nDevil
 3061A0	Lv 20+ &\nUse Evil Eye:\nLucifer
@@ -19,17 +19,17 @@
 306570	Use Topaz:\nHecatoncheir
 3065A0	Use Agate:\nTitan
 306620	Use Wing:\nDemon
-306730	Use Hematite:\nBounty Hunter
+306730	Use Hematite:\nHeadhunter
 306770	Use Peridot:\nExecutioner
 3067B0	Use Topaz:\nScout
 3068F0	Use Horn:\nDevil
 306920	Use Diamond:\nSeraphim
-306950	Lv 20+ &\nLight ○ or up &\nUse Light Shard &\nValkyrie
+306950	Lv 20+ &\nLight ○ or up &\nUse Light Shard:\nValkyrie
 306A60	Use Ruby:\nFafnir
 306A90	Use Amethyst:\nNidhogg
 306BA0	Use Aquamarine:\nPirate
 306BD0	Use Agate:\nThief
-306C00	Use Opal:\nTreasure Hunter
+306C00	Use Opal:\nRelic Hunter
 306CA0	Lv 10+ &\nUse Dragon Scale:\nLarva
 306E30	Defense 20+:\nBerserker
 306E70	Lv 5+ &\nHP 20+:\nDark Knight
@@ -37,8 +37,8 @@
 306FD0	Use Feather:\nCockatrice
 307000	Use Scale:\nGiant Snake
 307140	Use Garnet:\nAmazoness
-307170	Lv 5+ &\nUse Dragon Scale:\nDragon Tamer
-3071C0	Lv 10+ &\nUse Diamond:\nUnicorn Knight
+307170	Lv 5+ &\nUse Dragon Scale:\nDrake Tamer
+3071C0	Lv 10+ &\nUse Diamond:\nUnicorn Rider
 307260	Use Claw:\nDevil
 3072E0	Use Feather:\nHumbaba
 307420	Lv 5+:\nBarbarian
@@ -49,7 +49,7 @@
 307690	Lv 5+:\nPriest
 3076C0	Lv 7+:\nSaint Algar
 307730	Lv 6+:\nSpore
-307860	Use Moonstone:\nBounty Hunter
+307860	Use Moonstone:\nHeadhunter
 3078A0	Lv 5+ &\nUse Onyx:\nRogue
 3078E0	Use Peridot:\nThief
 3079F0	Use Onyx:\nAssassin
@@ -62,7 +62,7 @@
 307CD0	Use Agate:\nHumbaba
 307DA0	Use Amethyst:\nCarbuncle
 307DD0	Use Fang:\nHellhound
-307EE0	Use Claw:\nAndro Scorpion
+307EE0	Use Claw:\nScorpion Man
 307F10	Use Horn:\nMinotaur
 307F40	Use Fang:\nSatyr
 3080D0	Use Claw:\nAnubis
@@ -146,7 +146,7 @@
 30ACC0	Use Light Shard:\nSpore
 30AE10	Lv 20+ &\nUse Hellfire:\nDemon
 30AF70	Use Ruby:\nGas Cloud
-30AFE0	Use Onyx:\nInvisible Stalker
+30AFE0	Use Onyx:\nStalker
 30B140	Use Lapis Lazuli:\nGas Stalker
 30B180	Use Hellfire:\nIgnis Fatuus
 30B1C0	Use Aquamarine:\nSlime
@@ -155,10 +155,10 @@
 30B3C0	Use Garnet:\nWight
 30B3F0	Use Claw:\nZombie
 30B4C0	Use Claw:\nGhoul
-30B4F0	Use Mark of Love:\nJack-o'-Lantern
-30B5D0	Lv 10+ &\nUse Mark of Courage:\nAndro Scorpion
+30B4F0	Use Mark of Love:\nPumpkin Jack
+30B5D0	Lv 10+ &\nUse Mark of Courage:\nScorpion Man
 30B620	Use Fang:\nGiant Snake
-30B7C0	Use Claw:\nGiant Scorpion
+30B7C0	Use Claw:\nBig Scorpion
 30B7F0	Use Dragon Scale:\nNaga
 30B820	Lv 5+ &\nUse Topaz:\nWorm
 30B9C0	Use Garnet:\nMerman
@@ -177,7 +177,7 @@
 30C140	Use Aquamarine:\nWendigo
 30C220	Use Fang:\nChimera
 30C250	Use Feather:\nHippogriff
-30C340	Lv 5+ &\nUse Dragon Scale:\nDragon Knight
+30C340	Lv 5+ &\nUse Dragon Scale:\nDragoon
 30C390	Lv 5+ &\nLight ○ or up:\nKnight
 30C410	Lv 4+:\nArcher
 30C530	Lv 5+ &\nUse Mark of Strength:\nBirdman
@@ -204,7 +204,7 @@
 30D250	Lv 3+ &\nUse Dragon Scale:\nSalamander
 30D350	Lv 10+ &\nUse Emerald:\nGas Cloud
 30D3A0	Lv 5+ &\nUse Hellfire:\nSpirit
-30D4C0	Lv 5+ &\nUse Ruby:\nFortune Teller
+30D4C0	Lv 5+ &\nUse Ruby:\nSoothsayer
 30D510	Lv 10+ &\nPhysical ○ or up &\nUse Claw:\nMist Racer
 30D830	Use Spirit Shard:\nFlesh Golem
 30D870	Use Wing:\nGargoyle
@@ -277,7 +277,7 @@
 3101A0	Use Topaz:\nDryad
 3101D0	Use Jade:\nRusalka
 310200	Lv 10+ &\nUse Mark of Love:\nUndine
-310300	Use Jade:\nFortune Teller
+310300	Use Jade:\nSoothsayer
 310340	Lv 5+ &\nUse Diamond:\nMiko
 3103D0	Use Mark of Courage:\nSlime
 3104E0	Use Aquamarine:\nGillman
@@ -287,11 +287,11 @@
 310810	Lv 5+ &\nUse Fang:\nKnight
 310850	Use Hematite:\nRoyal Guard
 310890	Lv 10+ &\nUse Ruby:\nSwordmaster
-3109B0	Lv 5+ &\nUse Horn:\nUnicorn Knight
+3109B0	Lv 5+ &\nUse Horn:\nUnicorn Rider
 310AF0	Use Amethyst:\nDruid
-310B20	Use Diamond:\nFortune Teller
+310B20	Use Diamond:\nSoothsayer
 310B60	Lv 3+ &\nUse Emerald:\nShaman
-310C70	Use Moonstone:\nJack-o'-Lantern
+310C70	Use Moonstone:\nPumpkin Jack
 310CB0	Use Mark of Courage:\nLich
 310CE0	Lv 5+:\nSpirit
 310DC0	Lv 5+ &\nUse Light Shard:\nFenghuang
@@ -306,12 +306,12 @@
 3115D0	Lv 5+:\nAmazoness
 311600	Lv 5+ &\nUse Spirit Shard:\nRune Knight
 311650	Lv 10+ &\nUse Light Shard:\nSacred Saber
-3116A0	Lv 6+ &\nUse Horn:\nUnicorn Knight
+3116A0	Lv 6+ &\nUse Horn:\nUnicorn Rider
 311780	Use Claw:\nHarpy
 3117B0	Lv 10+ &\nUse Light Shard:\nFenghuang
 311900	Lv 5+ &\nUse Diamond:\nBouncer
 311940	Lv 10+ &\nUse Garnet:\nSoldier
-311980	Use Emerald:\nTreasure Hunter
+311980	Use Emerald:\nRelic Hunter
 311AB0	Use Emerald:\nFairy
 311AE0	Lv 10+ &\nUse Mark of Courage:\nLorelei
 311B30	Use Spirit Shard:\nNymph
@@ -334,14 +334,14 @@
 312730	Use Spirit Shard:\nAlchemist
 312770	Physical - or up &\nUse Emerald:\nSage
 3128F0	Use Fang:\nAssassin
-312920	Lv 20+ &\nUse Onyx:\nInvisible Shade
+312920	Lv 20+ &\nUse Onyx:\nInvisible
 312970	Use Lapis Lazuli:\nThief
 312AC0	Use Emerald:\nLeviathan
 312B00	Use Jade:\nOuroboros
 312C90	Use Onyx:\nAstaroth
 312CC0	Use Hematite:\nGabriel
 312CF0	Use Diamond:\nMichael
-312F50	Stone - or up &\nPoison ○ or up &\nParalysis ○ or up &\nUse Onyx:\nInvisible Shade
+312F50	Stone - or up &\nPoison ○ or up &\nParalysis ○ or up &\nUse Onyx:\nInvisible
 312FC0	Lv 10+ &\nUse Dragon Scale:\nNinja Master
 3130B0	Use Aquamarine:\nLeviathan
 313190	Lv 3+ &\nUse Lapis Lazuli:\nDjinn
@@ -379,7 +379,7 @@
 314520	Use Fang:\nScout
 3147B0	Use Hematite:\nGigas
 3147E0	Use Topaz:\nHill Giant
-3148A0	Use Fang:\nBounty Hunter
+3148A0	Use Fang:\nHeadhunter
 314920	Use Garnet:\nMandragora
 3149F0	Use Agate:\nBandit
 314A20	Use Onyx:\nRogue
@@ -388,7 +388,7 @@
 314BE0	Lv 3+ &\nUse Feather:\nNymph
 314CF0	Use Wing:\nPegasus
 314E10	Lv 5+ &\nUse Fang:\nBeast Tamer
-314E50	Lv 10 &\nUse Wing:\nPegasus Knight
+314E50	Lv 10+ &\nUse Wing:\nSky Knight
 314E90	Use Agate:\nRapierer
 314FE0	Lv 20+ &\nUse Evil Eye:\nAstaroth
 315020	Use Diamond:\nSacred Saber
@@ -405,7 +405,7 @@
 3157E0	Lv 5+:\nGhoul
 3158E0	Lv 20+ &\nUse Light Shard:\nVolt
 315A80	Lv 5+ &\nUse Jade:\nEnchanter
-315AC0	Use Onyx:\nFortune Teller
+315AC0	Use Onyx:\nSoothsayer
 315B00	Lv 10+ &\nUse Mark of Love:\nPrincess
 315B40	Lv 5+ &\nUse Emerald:\nShaman
 315C90	Lv 5+ &\nEarth ○ or up:\nMage
@@ -413,6 +413,6 @@
 315D00	Lv 5+ &\nFire ○ or up:\nSorcerer
 315DA0	Lv 5+ &\nUse Fang:\nGiant Snake
 315E80	Use Topaz:\nDullahan
-3160E0	Lv 10+ &\nUse Hellfire:\nDragon Zombie
+3160E0	Lv 10+ &\nUse Hellfire:\nDracolich
 316130	Use Opal:\nGhoul
 316160	Use Hematite:\nSkeleton

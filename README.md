@@ -27,8 +27,8 @@ If the patcher rejects your ROM, it is a different or modified copy. Compare it 
 | | Japanese original | Patched |
 |---|---|---|
 | Size | 8,388,608 bytes | 16,777,216 bytes |
-| CRC32 | `9C534023` | `7406E431` |
-| SHA-1 | `c7bda17313fdef597ccec98502e71c7e61281c9b` | `92b234d98bef16bf48d4fe6e6ce84fffc9d0206f` |
+| CRC32 | `9C534023` | `1B805442` |
+| SHA-1 | `c7bda17313fdef597ccec98502e71c7e61281c9b` | `292901cb44e3ba5e35c44d34204595a6f9fda6a3` |
 
 Start a new game: saves from the Japanese version have not been tested. When you update, patch the original Japanese ROM
 again, not an already patched one.

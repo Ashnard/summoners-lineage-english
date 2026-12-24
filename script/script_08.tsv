@@ -10,7 +10,7 @@
 2D210C	There doesn't seem to be anyone here.<E>
 2D212E	Hey, <8B><90><8F>, look what I found lying here.<E>
 2D215A	Is it all right to just take it?<E>
-2D2184	Why not? It looks like nobody lives here any more.<E>
+2D2184	Why not? It looks like nobody lives here anymore.<E>
 2D21C0	Hmm...<P>Oh, well. Let's take it.<E>
 2D21F0	It looks like it's been ages since anyone lived here.<E>
 2D2220	There's dust all over the floor, so I think you're right.<E>
@@ -22,7 +22,7 @@
 2D22FE	I guess no human would live here, with <8B>Orcs<8F> around...<E>
 2D2346	There's nobody here either...<P>Just what you'd expect from a den of monsters.<E>
 2D2386	Who'd live in a gloomy place like this, except monsters?<P>But I never thought I'd be stuck with you even after coming to this time.<E>
-2D240E	That's my line.<P>Why do I have to go travelling with this <8B>tomboy<8F> all over again...?<E>
+2D240E	That's my line.<P>Why do I have to go traveling with this <8B>tomboy<8F> all over again...?<E>
 2D246E	Would you quit calling me that already!?<E>
 2D24A4	What's wrong with telling the truth!?<P>You can't even cook a single thing...<E>
 2D24EA	That's not true!<P>I can at least cook...<E>
@@ -44,7 +44,7 @@
 2D29C4	I won't.<P>But what would happen if <8B>Oik<8F> and his gang defeated <8B>Maxwell<8F>?<E>
 2D2A1E	Normally, whoever defeats a spirit can form a pact with it. But since he already has a pact,<P>the one who gets the <8C>ring<8F> first becomes that spirit's master.<P>Even if <8B>Oik<8F> beats us to it, he doesn't know how to use a <8C>Pact Ring<8F>, so we might be able to get it back later.<E>
 2D2B0C	And if we defeat <8B>Oik<8F> first?<E>
-2D2B36	His men would panic, and some of them would run for it.<P>There's a danger that in all the confusion, we might not be able to recover the <8C>ring<8F>.<E>
+2D2B36	His followers would panic, and some of them would run for it.<P>There's a danger that in all the confusion, we might not be able to recover the <8C>ring<8F>.<E>
 2D2BBA	I see... So it really would be best to defeat <8B>Maxwell<8F> first.<E>
 2D2C0C	There's nobody here...<P>Hm? There's something stuck to the wall...<P>"Use a <8C>Mark of S...<8F> on a <8B>Troll<8F> of <8B>Level 10<8F> or higher, and it changes into a <8B>Gre...el<8F>"...?<P>It's stained in places, so I can't read it all, but I'll remember it, just in case.<E>
 2D2CDA	As you'd expect... there's nobody here.<E>
@@ -95,7 +95,7 @@
 2D4102	I'm sure she already understands.<P>It's just that there are some things she can't put behind her so easily.<P>Try to understand her feelings too.<E>
 2D4174	I will...<E>
 2D4184	<8B>Orc<8F> <8B><9B><8F> joined the party!<E>
-2D41B2	Got the <8C>Summon Ring<8F> <8C>Orc Ring<8F>!<E>
+2D41B2	Got a <8C>Summon Ring<8F>: <8C>Orc Ring<8F>!<E>
 2D41E6	I'm sorry, but if <8B><9A><8F> hates it that much, I can't take you with us.<P>Would you please leave here right away?<E>
 2D425C	I see...<P>That's too bad, oink...<P>I wanted to help you out, oink.<P>But it can't be helped, oink. I'll go and live quietly someplace with no humans, oink...<P>I hope your journey ends safely, oink.<P>Thanks for everything, oink...<E>
 2D4334	Was it really right... to do that?<E>
@@ -164,10 +164,10 @@
 2D5E64	Thank you.<P>It looks like it'll take a bit more time to bring <8B><9A><8F> around.<E>
 2D5EAC	Hey, <8B><90><8F>, why do you care so much about <8B><9A><8F>?<E>
 2D5EE6	Hmm, it isn't only <8B><9A><8F>, you know.<P>I just think that rather than living your life always hating somebody,<P>it's more fun to live it with a smile...<P>I guess I'd just like everyone to be happy.<E>
-2D5FBA	Heehee... You really are kind, <8B><90><8F>...<P><8B>Macaron<8F> is happy to be travelling with someone like you, <8B><90><8F>.<E>
+2D5FBA	Heehee... You really are kind, <8B><90><8F>...<P><8B>Macaron<8F> is happy to be traveling with someone like you, <8B><90><8F>.<E>
 2D6028	So am I. Thank you for always cheering me up.<P>I'm sure I'll keep on causing you trouble, but please forgive me.<E>
 2D6090	There's nobody in this house.<E>
-2D60AC	You there, youngster. I have a favor to ask.<P>I'll give you this, so please protect the <8B>temple<8F>.<P>If they destroy the <8B>temple<8F>, I won't be able to go and say my daily prayers any more.<E>
+2D60AC	You there, youngster. I have a favor to ask.<P>I'll give you this, so please protect the <8B>temple<8F>.<P>If they destroy the <8B>temple<8F>, I won't be able to go and say my daily prayers anymore.<E>
 2D6138	Thank you very much for such a fine gift.<P>We'll protect it, I promise!<E>
 2D618C	Please look after the <8B>temple<8F>.<E>
 2D61AE	I never imagined that <8B>undead<8F> would attack the <8B>temple<8F>.<P>I wonder if the people in the <8B>temple<8F> are all right.<E>
