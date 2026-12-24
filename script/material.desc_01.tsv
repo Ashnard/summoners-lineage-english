@@ -1,0 +1,24 @@
+1F74EC	Raises a unit's Move by 1.
+1F7588	Raises a unit's Attack by 1.
+1F7624	Raises a unit's Defense by 1.
+1F76C0	Raises a unit's HP by 1.
+1F775C	Raises a unit's Move by 2.
+1F77F8	Raises a unit's Attack by 2.
+1F7894	Raises a unit's Defense by 2.
+1F7930	Raises a unit's HP by 2.
+1F79CC	Changes a unit's Earth resistance.
+1F7A68	Changes a unit's Water resistance.
+1F7B04	Changes a unit's Fire resistance.
+1F7BA0	Changes a unit's Wind resistance.
+1F7C3C	Changes a unit's Thunder resistance.
+1F7CD8	Changes a unit's Light resistance.
+1F7D74	Changes a unit's Dark resistance.
+1F7E10	Changes a unit's Magic resistance.
+1F7EAC	Changes a unit's Physical resistance.
+1F7F48	Changes a unit's Paralysis resistance.
+1F7FE4	Changes a unit's Poison resistance.
+1F8080	Changes a unit's Stone resistance.
+1F811C	Changes a unit's Bind resistance.
+1F81B8	Changes a unit's Sleep resistance.
+1F8254	Changes a unit's Confusion resistance.
+1F82F0	Used to change the class of

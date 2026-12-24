@@ -1,0 +1,105 @@
+2B18C0	The surface world has changed a lot since I, <8B>Macaron<8F>, lived in it.<P>Oh, is that somebody over there?<E>
+2B192A	Th-That's a monster called a <8B>Goblin<8F>.<E>
+2B1960	It looks like it's noticed us. It's coming to attack!<E>
+2B1996	What? But we didn't do anything to it!<E>
+2B19C0	I know. Some monsters attack people for setting foot in their living space... their territory, I guess you'd say.<E>
+2B1A26	What do we do? We have to run...<E>
+2B1A46	It's all right. Leave this to me.<E>
+2B1A62	Huh? But it looks strong! <8B><90><8F>, will you be okay on your own?<E>
+2B1A94	I won't be the one fighting, so there's no need to worry.<E>
+2B1AD0	You mean... I have to fight too?<E>
+2B1B04	No, no. I'd never make a little girl like you do that. Don't worry.<E>
+2B1B48	But there's nobody else around who could help us. What are you going to do?<E>
+2B1B92	I have this <8C>ring<8F>, remember?<E>
+2B1BB8	Your <8C>ring<8F>? What about your <8C>ring<8F>?<E>
+2B1BE4	With this <8C>ring<8F>, I can call lots of friends to come and fight at my side.<P>It's called <8B>summoning<8F>.<E>
+2B1C5E	I'm going to explain a number of things now. It may take a while.<E>
+2B1CC8	All right, let me tell you about <8B>summoning monsters<8F>.<P>To summon a monster, I have to be standing on a <8B>summoning base<8F> myself.<E>
+2B1D62	What's a summoning base?<E>
+2B1D7E	Do you see that round red patch of ground to the <8B>northeast<8F> (upper right) of where I'm standing?<P>That's called a <8B>magic circle<8F>. It's one kind of base you can summon monsters from.<P><8B>Castles<8F>, <8B>forts<8F>, <8B>temples<8F> and <8B>ruins<8F> are bases for summoning too, so remember that.<P>So, to summon a monster, let's start by moving to that magic circle.<P>To <8B>move<8F> me, put the <8C>cursor<8F> over me and press the <8C>A Button<8F>.<P>A menu will open. Choose <8B>Move<8F> and press the <8C>A Button<8F>.<P>The area shown in <8B>blue squares<8F> is as far as I can move in one go.<E>Take the <8C>cursor<8F> to where you want me to stop and press the <8C>A Button<8F>, and I'll go there.<P>It isn't just me. You can move our monster friends in the same way, so remember that.<E>
+2B207A	Can you stop anywhere, as long as it's a blue square?<E>
+2B20B4	Yes, I can stop wherever I like inside the blue squares.<P>Just be careful, because some terrain will <8B>hurt you<8F> if you stop on it.<P>For now, though, move me to the magic circle so I can summon a monster.<E>
+2B2186	Oh, that's right. Let's get to the magic circle and summon a monster friend!<E>
+2B21D6	That's the end of my phase.<P>You probably noticed <8B>Suspend<8F> in the menu when you ended the phase.<P>You can suspend this game at any time during your own phase.<P>Next time you play, choose <8B>Resume<8F> to pick up right where you left off.<P>It's a handy feature, so keep it in mind.<E>
+2B2318	So now our phase is over.<P>Next turn, it's finally time to summon!<P>Oh, but the enemy has a phase first, right? Good luck, <8B><90><8F>!<E>
+2B23AA	Huh? I thought you were going to move to the magic circle.<P>You told me that if you weren't on it, you couldn't summon next turn...<P>Well, you must have something in mind, so I'll leave it to you, <8B><90><8F>.<P>But the enemy won't wait for us. Good luck, <8B><90><8F>!<E>
+2B24A8	The enemy phase is about to begin.<E>
+2B24CE	Hey, <8B><90><8F>... It won't just jump on us right away, will it?<E>
+2B2510	Hmm, it's only a <8B>Goblin<8F>, so it can't reach us this turn.<P>Everyone has a set <8B>movement range<8F>, which is how far they can walk in a turn.<P>A monster with a high range might close in all at once, but we're fine for now.<E>
+2B25F2	Movement range... You mean those blue squares that came up when you moved, <8B><90><8F>?<E>
+2B263A	Yes, exactly. You're a clever girl, <8B>Macaron<8F>.<E>
+2B266C	Movement range differs from monster to monster.<P>On top of that, the <8B>movement cost<8F> changes with the terrain you cross.<E>
+2B26E2	Movement cost?<E>
+2B26F8	It's how much trouble a monster has crossing that terrain.<P>It mostly depends on the <8B>monster's element<8F> and the <8B>terrain's element<8F>.<P>When the two match, the cost is low.<P>Otherwise the going is harder, and it costs more.<P>But if the terrain has no element, it costs the same small amount for anyone.<P>It also depends on <8B>whether the monster can fly<8F>.<P>Naturally, flying monsters cross terrain with less effort... so their movement cost is lower.<E>
+2B2958	I see! So that's how it works.<P>By the way, <8B><90><8F>, you can summon monsters, right?<P>Does that mean there are other people out there who can do it too?<E>
+2B29F8	Yes. I doubt it's summoning, but there are probably others who can call allies to them.<P>In my case, it's an art called <8B>summoning<8F> that was handed down by my ancestors.<P>What those people do is likely something different.<E>
+2B2ACC	Why is that?<E>
+2B2ADA	Sadly, the art of summoning isn't very well known.<P>It hasn't been studied much, either. My ancestor managed to revive it somehow,<P>and my family has kept on researching it. That's about all there is to it.<E>
+2B2BB4	Then there's no way that <8B>Goblin<8F> is going to summon friends?<E>
+2B2C00	That's right. I've fought <8B>Goblins<8F> a few times, and they've never once called for help.<P>Besides, everyone I've met who could call allies needed a base to do it, just like me.<P>I'm sure we'll be fine.<E>
+2B2CDE	That makes me feel a bit better.<P>Can you summon any monster at all, <8B><90><8F>?<E>
+2B2D38	I can summon any <8B>monster I have a pact with<8F>.<E>
+2B2D74	A pact?<E>
+2B2D8E	Yes.<P>I use a ring called a <8C>Pact Ring<8F> to form a pact with a monster or a person. Then I can summon them.<P>There are several kinds of <8C>Pact Ring<8F>. Which <8C>ring<8F> you need depends on the monster's race or element.<P>For that Goblin, I'd need an <8C>Earth Ring<8F> to match its element,<P>or a <8C>Demi-human Ring<8F> to match its race.<E>
+2B2EDE	Oh, I see! How do you form a pact?<E>
+2B2F10	I have to be right beside the monster I want a pact with.<P>And the monster has to be willing to form a pact with me.<P>Most monsters will only accept someone stronger than they are, so I have to beat them in battle first.<E>
+2B302C	So <8B><90><8F>, you can form a pact if you fight a monster yourself and win?<E>
+2B3082	Yes, exactly. If it's willing after I've won the battle, we can form a pact.<P>But if I don't have the right <8C>Pact Ring<8F> then, it won't work.<P>Now, the <8B>Goblin<8F> is about to act. Let's see what it can do.<E>
+2B3172	The enemy's getting closer and closer.<P>I forgot to mention something. If you stop moving where an ally is, you can form a <8B>party<8F> with them.<P>A party can only have up to three members. After that, nobody else can move to that spot.<P>While you're in a party, the whole party gets just one action, so be careful.<E>
+2B32A4	So you get fewer actions? Then isn't it better not to do it?<E>
+2B32FC	It's true that apart, three of us could each act once, for a total of three actions,<P>while a party of three only gets one between them.<P>But acting together also means all three can fight the same enemy at the same time.<E>
+2B33EC	Oh, I get it! It's useful against strong enemies you couldn't beat one-on-one.<E>
+2B3436	Even an enemy that one could never beat alone might fall to two or three together.<P>When you form a party, you need to choose a <8B>leader<8F>.<E>
+2B34CA	A leader?<E>
+2B34D8	It's the most important role in the party. The leader is the one who attacks first in battle.<P>The leader also decides the party's movement range.<E>
+2B3566	So being the leader is a big job.<P>Once you've made a party, can you ever split up again?<E>
+2B35CE	You can split up at any time, as long as the party hasn't acted yet.<P>Put the <8C>cursor<8F> over a party that hasn't acted and press the <8C>A Button<8F>.<P>When the menu opens, choose <8B>Split<8F> and pick the monster you want to separate.<P>You could even make a fast monster the leader and have it carry the others along.<E>
+2B3716	That's a neat trick. We'd better remember it.<E>
+2B3754	Well, it's my turn again.<E>
+2B377A	But you're not on the magic circle, so you can't summon yet, can you?<E>
+2B37BE	No. That's how it is, I'm afraid.<P>Still, let me explain how summoning works, for future reference.<E>
+2B3820	You're on the magic circle, so you can summon right away, can't you?<E>
+2B385A	Yes, that's right. Let me explain how to do it.<E>
+2B3894	Okay.<E>
+2B389E	While I'm on a base for summoning, put the <8C>cursor<8F> over me and press the <8C>A Button<8F>.<P>A menu will open. Choose <8B>Summon<8F> and press the <8C>A Button<8F>.<P>You'll see a list of the monsters I can summon. Pick the one you want.<P>Then the summoned monster has to be placed on the map.<P>Blue squares will appear, just like when you move. Put the monster on one of them and you're done.<P>But summoning a monster takes <8C>mana<8F>.<P>How much <8C>mana<8F> it takes depends on the monster.<P>Even if a monster is on the list, I can't summon it without enough <8C>mana<8F>.<P>By <8B>capturing<8F> bases such as towns and castles, you gain <8C>mana<8F> at the start of your phase.<P>The more bases you have, the more <8C>mana<8F> you get, so aim to capture bases first.<P>To capture a base, just have an ally of a human class stop on it.<P>A party will do as well, as long as one member is of a human class.<E>
+2B3C96	If you've done your best but really can't see a way to win,<P>choose <8B>Surrender<8F> in the menu you use to end your phase, and you can escape from the stage.<P>But be careful. You'll lose every ally who's on that stage.<E>
+2B3D7A	The enemy's quite close now. Let me explain <8B>how to fight<8F>.<P>To fight an enemy, put the <8C>cursor<8F> over an ally and press the <8C>A Button<8F>.<P>A menu will open. Choose <8B>Attack<8F> and press the <8C>A Button<8F>.<P>Then pick a target with the <8C>cursor<8F>, and the battle will begin.<P>If no enemy is <8B>within reach<8F>, Attack won't appear in the menu.<E>
+2B3F08	What do you mean by within reach?<E>
+2B3F20	Normally, a monster can only attack the squares right around it.<P>That means enemies <8B>above<8F>, <8B>below<8F>, <8B>left<8F>, <8B>right<8F>, or on any of the four <8B>diagonals<8F>.<P>Some monsters can <8B>attack from a distance<8F>, but then you choose <8B>Skill<8F> instead of Attack.<P>Each monster learns different <8B>skills<8F>. Some of them can even <8B>heal allies<8F>.<P>Making good use of each monster's <8B>skills<8F> to tip the battle your way is the secret to winning.<E>
+2B4140	How do they learn those <8B>skills<8F>?<E>
+2B416A	Fighting enemies earns <8C>experience<8F>. Monsters learn skills as their <8B>level<8F> goes up.<P>A higher <8B>level<8F> makes the monster itself stronger as well,<P>so if you want one to grow, let it fight as often as you can.<P>Another way to make them grow is by <8B>fusing relics<8F>.<E>
+2B426C	Fusing <8B>relics<8F>?<E>
+2B4284	When you defeat a monster, you sometimes get an item called a <8B>relic<8F>. You can fuse it with a monster.<P>Depending on the kind of <8B>relic<8F>, it changes the monster's abilities in different ways.<P>They're all meant to help it grow, but in some cases they can <8B>make it weaker<8F> instead.<P>You can have too much of a good thing, as they say. So be careful.<P>To fuse one, put the <8C>cursor<8F> over an ally and press the <8C>A Button<8F>.<P>A menu will open. Choose <8B>Status<8F> and press the <8C>A Button<8F>.<P>Next, put the <8C>cursor<8F> over the monster you want and press the <8C>A Button<8F>.<P>Choose <8B>Fuse<8F> from the menu, then pick a relic. It'll be fused, and the monster will grow.<P>It's handy when you want to raise one particular ability.<P>Growing can also let a monster <8B>change class<8F> into another one.<E>
+2B45E8	Change class?<E>
+2B45FC	When a monster turns into a different monster, we call it a class change.<P>Every monster has its own set of conditions for changing class.<P>You have to meet them first, but once you do, it can change class at any time.<P>In that same menu where you chose Fuse, just choose <8B>Evolve<8F>.<P>If the monster can't change class yet, though, nothing will happen.<E>
+2B4784	So many new words... My head's spinning.<E>
+2B47BC	You can just try things out as we go along.<P>When you find a new item or make a new friend, think back on what I've told you<P>and give it a try. That's the quickest way to learn.<P>It's how I learned it all myself.<E>
+2B4980	There's something on the ground...<E>
+2B49B4	You made it to the magic circle! Now it's time to summon a monster!<E>
+2B49EE	Hmm, I'm sorry, but I can't summon one just yet.<E>
+2B4A24	What? Why not? You're standing on the magic circle!<E>
+2B4A54	Yes, everything's ready for it, but I can't <8B>act<8F> any more for now.<E>
+2B4AA2	What do you mean, you can't act?<E>
+2B4AC6	I can only take one action during my own <8B>phase<8F> of each <8B>turn<8F>. It's the same for our monsters.<P>I've used mine up, so there's nothing more I can do this turn.<E>
+2B4B72	Turn? Phase?<E>
+2B4B8A	A phase tells you whose time it is to act.<P>When my phase ends, the other side's phase begins. We take them one after the other.<P>I can only move our allies during my own phase.<P>The enemy won't move during my phase, so you can take your time to plan<P>and have each monster do whatever you think is best.<P>On the other hand, I can't move during the enemy's phase.<P>A turn is how we divide up time. My phase and the enemy's phase together make one turn.<P>Once both phases are over, the turn ends and the next one begins.<P>As turns go by, the <8B>weather may change<8F>, and sometimes the <8B>terrain changes<8F> as well.<E>
+2B4E74	Oh, I see.<P>But it's our phase now, isn't it? So can't you still move?<E>
+2B4ED2	It's true that during my phase, I can move myself and every one of our monsters.<P>But each of them can only take one action in the same phase.<P>Once that's done, you can't have the same one do anything else until the next phase.<E>Besides <8B>moving<8F>, actions include <8B>attacking<8F> and using <8B>skills<8F>.<E>
+2B503A	So you've only just moved here, <8B><90><8F>,<P>and that means you can't do anything else during this phase?<P>And since we don't have any friends here, there's nothing left for us to do?<E>
+2B50F6	That's right. If we had allies I could move them, but we don't, so let's end the phase.<E>
+2B515A	Put the <8C>cursor<8F> on a spot with no allies or enemies on it, and press the <8C>A Button<8F>.<P>A menu will open. Choose <8B>End Turn<8F> and press the <8C>A Button<8F>.<E>
+2B5220	When you enter a base, you can sometimes get information from the people there.<P>You may find items and other important things as well, so it's a good idea to stop by.<E>
+2B5530	After passing through here, take the path on the right...<P>And once I'm through this gate...<E>
+2B5574	There it is! <8B>"The place where light shines in"<8F>!<E>
+2B559E	It's just as the texts I studied said. I knew it had to be in these <8B>ruins<8F>.<P>Now, south from here... One... two... three...<P>And then east... One... two... three... four... Is it this pillar?<P>If I turn this pillar... I should finally come face to face with the <8C>Pact Ring<8F>...<E>
+2B56A8	Huh? That's strange... I'm sure this is the right pillar...<E>
+2B56FE	Rumble, rumble, rumble...<E>
+2B5716	Wh-What? What's that noise?<P>Ah! The floor is... Aaaaaaaaah!<E>
+2B5760	<8B>Professor Garrel<8F>!<E>
+2B5774	Hm...<P>Oh, <8B>Zex<8F>. What's the matter?<E>
+2B57A8	In the woods out back, a little bird...<E>
+2B57C0	Here, let me see...<P>...I'm sorry. I'm afraid it's too late...<E>
+2B580C	Too late?<P>Do you mean you can't repair it, the way you did when I was damaged?<E>
+2B5858	Repair... Yes, I suppose if it were you, I could repair the damage.<P>But I'm afraid it isn't so with living things. If they're badly hurt, they die. And when their time comes, they die as well.<E>
+2B5914	Die?<E>
+2B591C	That's right.<P>Death comes to people too, in the end. The life of a living thing is limited, you see.<P>I wanted to lengthen those limited human lives, even if only a little. That's why I went on with my research all these years.<E>

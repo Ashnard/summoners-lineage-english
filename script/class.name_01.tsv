@@ -1,0 +1,230 @@
+280A68	Fighter
+280AD8	Knight
+280B48	Mercenary
+280BB8	Swordmaster
+280C28	Gladiator
+280C98	Samurai
+280D08	Paladin
+280D78	Soldier
+280DE8	Royal Guard
+280E58	Dark Knight
+280EC8	Griffin Knight
+280F38	Dragoon
+280FA8	Barbarian
+281018	Berserker
+281088	Archer
+2810F8	Gunner
+281168	Sniper
+2811D8	Amazoness
+281248	Rapierer
+2812B8	Valkyrie
+281328	Unicorn Rider
+281398	Sky Knight
+281408	Rune Knight
+281478	Beast Tamer
+2814E8	Drake Tamer
+281558	Mist Racer
+2815C8	Sword Dancer
+281638	Sacred Saber
+2816A8	Wizard
+281718	Mage
+281788	Sorcerer
+2817F8	Warlock
+281868	Necromancer
+2818D8	Alchemist
+281948	Scholar
+2819B8	Sage
+281A28	Hermit
+281A98	Summoner
+281B08	Elementalist
+281B78	Conjurer
+281BE8	Witch
+281C58	Shaman
+281CC8	Druid
+281D38	Soothsayer
+281DA8	Princess
+281E18	Onmyoji
+281E88	Miko
+281EF8	Pharmacist
+281F68	Enchanter
+281FD8	Illusionist
+282048	Cleric
+2820B8	Monk
+282128	Priest
+282198	Bishop
+282208	Healer
+282278	Soulmate
+2822E8	Christ
+282358	Messiah
+2823C8	Sacred
+282438	Saint Algar
+2824A8	Exorcist
+282518	Christopher
+282588	Thief
+2825F8	Invisible
+282668	Ninja
+2826D8	Scout
+282748	Pirate
+2827B8	Bandit
+282828	Bouncer
+282898	Headhunter
+282908	Relic Hunter
+282978	Trap Master
+2829E8	Executioner
+282A58	Rogue
+282AC8	Assassin
+282B38	Ninja Master
+282BA8	Brownie
+282C18	Leprechaun
+282C88	Fairy
+282CF8	Pixie
+282D68	Salamander
+282DD8	Nymph
+282E48	Gremlin
+282EB8	Djinn
+282F28	Dryad
+282F98	Alraune
+283008	Mandragora
+283078	Treant
+2830E8	Dwarf
+283158	Elf
+2831C8	Rusalka
+283238	Gruagach
+2832A8	Spriggan
+283318	Phoenix
+283388	Goblin
+2833F8	Kobold
+283468	Hobgoblin
+2834D8	Orc
+283548	Minotaur
+2835B8	Werewolf
+283628	Weretiger
+283698	Birdman
+283708	Scorpion Man
+283778	Lamia
+2837E8	Scylla
+283858	Medusa
+2838C8	Lizardman
+283938	Merman
+2839A8	Vodyanoy
+283A18	Mermaid
+283A88	Gillman
+283AF8	Siren
+283B68	Lorelei
+283BD8	Centaur
+283C48	Satyr
+283CB8	Troll
+283D28	Hill Giant
+283D98	Frost Giant
+283E08	Fire Giant
+283E78	Cloud Giant
+283EE8	Cyclops
+283F58	Titan
+283FC8	Gigas
+284038	Wendigo
+2840A8	Sasquatch
+284118	Hecatoncheir
+284188	Grendel
+2841F8	Argus
+284268	Dragon
+2842D8	Wyvern
+284348	Hydra
+2843B8	Sea Serpent
+284428	Fire Drake
+284498	Nidhogg
+284508	Tiamat
+284578	Bahamut
+2845E8	Fafnir
+284658	Quetzalcoatl
+2846C8	Ouroboros
+284738	Ladon
+2847A8	Shenlong
+284818	Leviathan
+284888	Basilisk
+2848F8	Cockatrice
+284968	Griffin
+2849D8	Hippogriff
+284A48	Pegasus
+284AB8	Unicorn
+284B28	Harpy
+284B98	Roc
+284C08	Fenghuang
+284C78	Worm
+284CE8	Big Scorpion
+284D58	Giant Snake
+284DC8	Naga
+284E38	Nagaraja
+284EA8	Coatl
+284F18	Hellhound
+284F88	Cerberus
+284FF8	Chimera
+285068	Manticore
+2850D8	Sphinx
+285148	Catoblepas
+2851B8	Carbuncle
+285228	Humbaba
+285298	Kraken
+285308	Behemoth
+285378	Gargoyle
+2853E8	Flesh Golem
+285458	Iron Golem
+2854C8	Talos
+285538	Slime
+2855A8	Spore
+285618	Fungus
+285688	Blast Spore
+2856F8	Ooze
+285768	Will-o'-Wisp
+2857D8	Ignis Fatuus
+285848	Mimic
+2858B8	Doppelganger
+285928	Gas Stalker
+285998	Homunculus
+285A08	Gas Cloud
+285A78	Stalker
+285AE8	Zombie
+285B58	Ghoul
+285BC8	Skeleton
+285C38	Spirit
+285CA8	Ghost
+285D18	Wraith
+285D88	Lich
+285DF8	Specter
+285E68	Mummy
+285ED8	Wight
+285F48	Vampire
+285FB8	Banshee
+286028	Dullahan
+286098	Phantom
+286108	Larva
+286178	Charon
+2861E8	Dracolich
+286258	Pumpkin Jack
+2862C8	Anubis
+286338	Angel
+2863A8	Seraphim
+286418	Cherubim
+286488	Michael
+2864F8	Gabriel
+286568	Raphael
+2865D8	Uriel
+286648	Fallen Angel
+2866B8	Demon
+286728	Devil
+286798	Lucifer
+286808	Beelzebub
+286878	Astaroth
+2868E8	Asmodeus
+286958	Belial
+2869C8	Gnome
+286A38	Undine
+286AA8	Ifrit
+286B18	Sylph
+286B88	Maxwell
+286BF8	Luna
+286C68	Shadow
+286CD8	Aska
+286D48	Volt
+286DB8	Origin
+286E28	Gremlin Lair
+286E98	Pluto

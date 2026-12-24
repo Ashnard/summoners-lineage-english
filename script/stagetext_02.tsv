@@ -1,0 +1,452 @@
+1FE560	Chance of inflicting ailments on\nEarth units rises by 30%.
+1FE590	Chance of inflicting ailments is\n100% on Earth units, but 0% on\nall others.
+1FE5E2	EXP gained becomes x1.5.
+1FE604	EXP gained is x2, but Attack is\nx0.8 and damage taken is x1.2.
+1FE658	Chance of inflicting ailments on\nFire units rises by 30%.
+1FE688	Chance of inflicting ailments is\n100% on Fire units, but 0% on all\nothers.
+1FE6DA	Effects of items on Attack and\nDefense become x1.5.
+1FE70A	Chance of inflicting ailments on\nThunder units rises by 30%.
+1FE73A	Chance of inflicting ailments is\n100% on Thunder units, but 0%\non all others.
+1FE78C	Chance of inflicting ailments on\nNeutral units rises by 30%.
+1FE7BC	Chance of inflicting ailments is\n100% on Neutral units, but 0% on\nall others.
+1FE80E	Chance of inflicting ailments on\nLight units rises by 30%.
+1FE83E	Chance of inflicting ailments is\n100% on Light units, but 0% on\nall others.
+1FE890	Chance of inflicting ailments on\nWater units rises by 30%.
+1FE8C0	Chance of inflicting ailments is\n100% on Water units, but 0% on\nall others.
+1FE912	Chance of inflicting ailments on\nWind units rises by 30%.
+1FE942	Chance of inflicting ailments is\n100% on Wind units, but 0% on all\nothers.
+1FE994	Recover
+1FE99E	Bind
+1FE9A8	Burn
+1FE9B0	Charm
+1FE9BA	Confuse
+1FE9C4	Freeze
+1FE9CE	Paralyze
+1FE9D8	Venom
+1FE9E0	Stone
+1FE9EA	Sleep
+1FE9F4	Axe
+1FE9FE	Tomahawk
+1FEA0A	Spike
+1FEA14	Impact
+1FEA20	Arrow
+1FEA28	Shot
+1FEA32	Cannon
+1FEA3C	Buster
+1FEA46	Breath
+1FEA4E	Spank
+1FEA58	Edge
+1FEA60	Slice
+1FEA6A	Strike
+1FEA76	Knock
+1FEA7E	Hit
+1FEA86	Crash
+1FEA92	Smash
+1FEA9E	Tusk
+1FEAA6	Fang
+1FEAB0	Bite
+1FEAB8	Rage
+1FEAC0	Attack
+1FEACA	Blow
+1FEAD2	Grapple
+1FEADE	Jolt
+1FEAE8	Burst
+1FEAF2	Stream
+1FEAFE	Blast
+1FEB08	Tornado
+1FEB14	Thrust
+1FEB1E	Needle
+1FEB28	Plunge
+1FEB32	Charge
+1FEB3C	Blade
+1FEB46	Cutter
+1FEB50	Break
+1FEB5A	Slash
+1FEB66	Voice
+1FEB6E	Whip
+1FEB78	Flick
+1FEB82	Tail
+1FEB8A	Beat
+1FEB92	Back
+1FEB9A	Berserk
+1FEBA4	Vamp
+1FEBAE	Recover Burn
+1FEBBE	Recover Freeze
+1FEBD0	Recover Paralysis
+1FEBE4	Recover Poison
+1FEBF6	Recover Stone
+1FEC08	Death Demi-human
+1FEC12	Death Construct
+1FEC1C	Death Dark
+1FEC28	Death Earth
+1FEC34	Death Fighter F
+1FEC3E	Death Fighter M
+1FEC48	Death Fire
+1FEC54	Death Beast
+1FEC5E	Death Giant
+1FEC68	Death Thunder
+1FEC74	Death Mage F
+1FEC7E	Death Mage M
+1FEC88	Death Neutral
+1FEC92	Death Holy
+1FEC9E	Death Dragon
+1FECA8	Death Spirit
+1FECB2	Death Undead
+1FECBC	Death Priest
+1FECC6	Death Angel/Devil
+1FECD0	Death Thief
+1FECDA	Death Water
+1FECE6	Death Air
+1FECF2	Death Fairy
+1FECFC	Double
+1FED04	Multi
+1FED0C	Group Aid
+1FED1C	First Aid
+1FED2E	Nurse
+1FED36	Heal
+1FED3E	Resurrection
+1FED4E	Cure
+1FED56	Critical
+1FED60	Wide
+1FED68	Empty
+1FED70	Fairy Killer
+1FED82	Death
+1FED88	Triangle Attack
+1FEDA0	Wild Blade Dance
+1FEDAA	Demi-human Killer
+1FEDC0	Dragon Killer
+1FEDD0	Magic Burst
+1FEDE2	Magic Storm
+1FEDF4	Strong Breath
+1FEE06	Attribute Attack
+1FEE1E	Dark Hole
+1FEE2C	Holy Ray
+1FEE3A	Big Bang
+1FEE46	Shadow Skill
+1FEE56	Beast Killer
+1FEE66	Demi-human 1
+1FEE6E	Demi-human 2
+1FEE76	Construct 1
+1FEE7E	Construct 2
+1FEE86	Ray
+1FEE8C	Holy
+1FEE96	Air
+1FEE9C	Wind
+1FEEA6	Fighter F 1
+1FEEAE	Fighter F 2
+1FEEB6	Fighter M 1
+1FEEBE	Fighter M 2
+1FEEC6	Water
+1FEED0	Ice
+1FEED8	Beast 1
+1FEEE0	Beast 2
+1FEEE8	Giant 1
+1FEEF0	Giant 2
+1FEEF8	Vice
+1FEF02	Power
+1FEF0A	Mage F 1
+1FEF12	Mage F 2
+1FEF1A	Mage M 1
+1FEF22	Mage M 2
+1FEF2A	Electric
+1FEF32	Thunder
+1FEF3C	Shadow
+1FEF46	Dark
+1FEF4E	Dragon 1
+1FEF56	Dragon 2
+1FEF5E	Spirit 1
+1FEF66	Spirit 2
+1FEF6E	Undead 1
+1FEF76	Undead 2
+1FEF7E	Priest 1
+1FEF86	Priest 2
+1FEF8E	Angel/Devil 1
+1FEF96	Angel/Devil 2
+1FEF9E	Thief 1
+1FEFA6	Thief 2
+1FEFAE	Fire
+1FEFB8	Flame
+1FEFC2	Clay
+1FEFCA	Rock
+1FEFD2	Fairy 1
+1FEFDA	Fairy 2
+1FEFE2	Rob
+1FEFE8	Counter Dark
+1FEFEE	Counter Earth
+1FEFF4	Counter Fire
+1FEFFA	Counter Thunder
+1FF002	Counter Ray
+1FF008	Counter Water
+1FF00E	Counter Air
+1FF014	Rush
+1FF01E	Revive
+1FF028	Steal
+1FF034	Metamorph
+1FF03E	Trap
+1FF048	Weapon
+1FF05A	Cost
+1FF062	Defense
+1FF06C	HP
+1FF078	Move
+1FF080	Type
+1FF08A	Level
+1FF092	Name
+1FF09A	Number
+1FF0A4	Attack
+1FF0AC	Element
+1FF0B6	An alchemist who makes something out of nothing
+1FF0D2	A little fairy of flowers and grass
+1FF0E0	A woman warrior who can wield a sword
+1FF0FC	A demi-human, half human and half scorpion
+1FF11E	An angel who lives in the heavens
+1FF12E	A monster with the head of a jackal
+1FF14E	A soldier who can handle a bow
+1FF168	A giant who is good at fighting alone
+1FF17E	A demon of the underworld who teaches secret arts
+1FF198	A killer who strikes from the shadows
+1FF1B4	A duke of hell who governs the souls of the dead
+1FF1D4	The spirit of light
+1FF1DE	A dragon of the dark element
+1FF1F0	A bandit who excels at fighting on land
+1FF208	A monster that foretells people's deaths
+1FF224	A brave barbarian
+1FF230	A monster with the power to turn things to stone
+1FF24A	One who tames wild beasts
+1FF260	The king of flies, ruler of souls
+1FF278	A monster like a gigantic bull
+1FF294	A demon with a fair face and a foul soul
+1FF2B2	A mad warrior who knows no fear
+1FF2C8	A demi-human with the wings of a bird
+1FF2DA	A bishop who preaches the teachings of God
+1FF2EE	A mushroom monster that is strong against Neutral
+1FF30E	A bodyguard who protects important people
+1FF32A	A hunter of bounties
+1FF334	A little fairy who lulls people to sleep
+1FF34A	A thunder monster
+1FF35A	A monster that resembles a black buffalo
+1FF37C	A demi-human, half human and half horse
+1FF39A	The many-headed watchdog of hell
+1FF3B4	The ferryman of the river of the dead
+1FF3D0	An angel who symbolizes knowledge
+1FF3E4	A monster like many animals mixed together
+1FF40A	A saint guided by God
+1FF41C	A priest who heals people with the power of God
+1FF432	A giant with the element of wind
+1FF446	A monster like a snake with wings
+1FF466	A bird monster with the power to turn things to stone
+1FF48C	One who calls forth spirits
+1FF49E	A savior who rescues many people
+1FF4B4	A little fairy covered all over in hair
+1FF4CE	A one-eyed giant who loves to eat people
+1FF4EC	A knight of darkness who wields a spear
+1FF500	A demon who lives in hell
+1FF510	A demon of the underworld who was once a god
+1FF528	A monster whose form changes with the beholder
+1FF54E	A monster that looks like a lizard
+1FF56A	A knight who rides a dragon
+1FF580	One who tames dragons
+1FF594	The monster of a dead dragon
+1FF5B0	A nature worshipper who reveres the wild
+1FF5C6	A little fairy in the form of a girl
+1FF5DE	A headless skeleton riding a horse
+1FF5F8	A fairy with a powerful body
+1FF60C	One who commands spirits
+1FF61C	A long-eared fairy who excels with the bow
+1FF634	A mage who gives magic power to objects
+1FF64E	An executioner who shows criminals no mercy
+1FF66A	An expert at driving out demons
+1FF682	An angel cast out for defying God
+1FF6A0	A little fairy who charms people
+1FF6B6	A dragon that breathes fire
+1FF6CC	A warrior who can wield a sword
+1FF6E6	A dragon clad in flames
+1FF700	A giant with a body wrapped in flames
+1FF716	A fortune teller who foresees the future
+1FF72C	A golem made from the bodies of living things
+1FF74C	A giant who lives on the ice fields
+1FF75C	A mushroom monster that scatters sleeping spores
+1FF782	One of the four archangels, who conveys God's will
+1FF79E	A monster that looks like a stone statue of a demon
+1FF7C0	A gaseous monster in human form
+1FF7D8	A gaseous monster
+1FF7EC	A monster that eats the flesh of the dead
+1FF808	A ghost monster of unknown nature
+1FF822	A gigantic scorpion monster
+1FF83C	A gigantic snake monster
+1FF852	An armored giant of the wind
+1FF868	A half-fish covered all over in scales
+1FF886	A gladiator
+1FF88E	The spirit who governs the earth
+1FF89C	A demi-human with a wicked nature
+1FF8AE	A little fairy in the form of an imp
+1FF8C4	A dweller of the underworld, close to a spirit
+1FF8E0	A giant who is strong against fairies
+1FF8F0	A monster with an eagle's head and a lion's body
+1FF916	A knight who rides a griffin
+1FF92E	A gunner who handles long-range weapons
+1FF944	A monster with a bird's body and a woman's face
+1FF966	A healer who tends to wounds
+1FF978	A giant with four arms
+1FF98E	A hunting dog of hell
+1FF99A	A hermit who supports the Earth element
+1FF9B4	A giant who lives on the hills
+1FF9C6	A monster born of a griffin and a horse
+1FF9E6	A large demi-human that resembles a goblin
+1FFA00	A monster born of alchemy
+1FFA1C	A bird-like monster that shines like gold
+1FFA3C	A bull-like monster that can turn things to stone
+1FFA5E	A dragon with many heads that lives in swamps
+1FFA80	The spirit who governs fire
+1FFA8E	A monster like a will-o'-the-wisp
+1FFAA6	An illusionist who leads people astray
+1FFAB8	A master of hiding whom no one can see
+1FFACC	A transparent monster that cannot be seen
+1FFAEA	A golem made of iron
+1FFAFE	A monster with a pumpkin for a head
+1FFB16	A wind fairy with the looks of a giant
+1FFB30	A knight on horseback who fights with a spear
+1FFB48	A small demi-human with the head of a dog
+1FFB60	A monster like a gigantic squid
+1FFB7E	A dragon with many heads
+1FFB96	A demi-human, half woman and half snake
+1FFBB6	A monster with a human head and a snake's body
+1FFBD6	A little fairy who confuses people
+1FFBEE	A gigantic dragon of the Water element
+1FFC06	The monster of a dead high-ranking mage
+1FFC28	A demi-human in the form of a lizard
+1FFC3E	A demi-human whose song stops you in your tracks
+1FFC5C	The lord of hell who leads the fallen angels
+1FFC7A	The spirit who governs the moon
+1FFC88	A magic user who is strong against Wind
+1FFC9E	A little fairy of grass who confuses people
+1FFCBA	It has a lion's head and a scorpion's tail
+1FFCDA	The spirit who governs the elements
+1FFCEA	A snake-haired woman whose gaze turns you to stone
+1FFD0C	A mercenary with outstanding attack power
+1FFD20	A demi-human, half woman and half fish
+1FFD40	A demi-human, half man and half fish
+1FFD60	A messiah who saves the world
+1FFD72	The chief of the four archangels
+1FFD8A	A shrine maiden with a strong sixth sense
+1FFD9C	A monster disguised as a treasure chest
+1FFDBA	A gigantic demi-human with the head of a bull
+1FFDD2	A woman fencer who uses the art of illusion
+1FFDE6	A monk who also fights hand to hand
+1FFDFA	A monster wrapped in bandages from head to toe
+1FFE1A	A gigantic snake, half goddess
+1FFE2C	A gigantic snake, half god
+1FFE3C	A mage of the dead who controls their spirits
+1FFE52	A dragon of the Thunder element
+1FFE64	The leader who unites the ninja
+1FFE7E	A water fairy in the form of a woman
+1FFE96	An onmyoji who has mastered the way
+1FFEA8	A monster that is strong against physical attacks
+1FFEC2	A brutal demi-human with the face of a pig
+1FFEDA	The king of spirits, able to restore matter
+1FFEFA	A dragon that moves swiftly
+1FFF10	A holy knight on horseback
+1FFF26	A monster like a horse with wings
+1FFF46	A woman knight who rides a pegasus
+1FFF5E	One who loves nature and lives with it
+1FFF78	A phantom monster of unknown origin
+1FFF92	An undying bird born of flames
+1FFFA8	A pirate who excels at fighting at sea
+1FFFC0	A little fairy with a bow
+1FFFD2	A king of the underworld, close to a spirit
+1FFFEC	A priest who serves God
+1FFFFC	A versatile mage skilled at winning hearts
+200018	A snake-like dragon that breathes paralysis
+200036	One of the four archangels, who governs healing
+200050	A fencer who wields a slender thrusting sword
+200068	A monster like a gigantic bird
+200084	A scoundrel
+2000A2	A royal guard who protects important people
+2000B4	A woman knight who can use magic as well
+2000D2	A magic user who speaks the holy tongue
+2000EA	A woman fencer who wields a holy sword
+2000FC	A sage who explains the reason of things
+200110	The creator of light
+20011C	A flame fairy like a lizard
+200134	A swordsman of the East
+200140	A giant who lives on snowy mountains
+200150	A demi-human, half human and half goat
+200170	A scholar versed in every field of learning
+20018C	A spy who is good at moving in secret
+2001A6	Her lower body is made up of many snakes
+2001CC	A snake-like dragon that lives in the sea
+2001EC	The angel closest to God
+2001FE	The spirit who governs darkness
+20020C	A sorcerer who is strong against fairies
+20021E	A ninja trained in the martial arts of the East
+20023E	A dragon with godlike power
+20025C	The spirit who governs the wind
+20026A	A woman-like demi-human whose song bewitches
+20028E	A monster that is a moving skeleton
+2002A8	A gel-like monster similar to an amoeba
+2002CE	A soldier skilled at sniping from long range
+2002EC	A soldier who can handle a spear
+200306	A sorcerer who is strong against Water
+20031A	A servant who guides souls
+20032A	A ghostly monster with no body
+200344	A monster with a woman's face and a lion's body
+200368	A soul monster made of plasma
+200384	A monster that scatters paralyzing spores
+2003A8	A fairy who can change the size of its body
+2003C4	A summoner who commands every living thing
+2003E2	A woman fencer who wields her sword as if dancing
+2003FC	A master with outstanding skill at the sword
+200412	A giant made of bronze
+200424	A thief who steals under cover of darkness
+200440	A dragon of the Earth element
+200452	A giant who is good with a spear
+20046C	One who excels at handling traps
+200486	A fairy that was once an ancient tree
+2004A2	A collector of treasures
+2004AE	A giant man-eating demi-human that lives in the dark
+2004CE	The spirit who governs water
+2004DC	A horse-like monster with a single horn
+200500	A woman knight who rides a unicorn
+20051A	One of the four archangels, who judges good and evil
+200538	A woman warrior who masters many weapons
+200556	A vampire monster that loves human blood
+200576	A water-dwelling demi-human with the face of a frog
+200594	The spirit of electricity
+2005A0	A white mage who is strong against Dark
+2005B6	A giant with the element of darkness
+2005CA	A demi-human between man and tiger
+2005E4	A demi-human between man and wolf
+2005FE	A dead monster that sucks out life force
+20061C	A monster like a floating soul
+200634	A witch who is strong against Fire
+200646	A mage who is strong against Earth
+20065A	A monster like a gigantic caterpillar
+20067C	A monster that is a vicious living ghost
+200692	A dragon with wings in place of forelegs
+2006B2	A dead monster that can move around
+2006D6	Play on one\nGame Boy Advance.
+20070A	Play on two systems\njoined by a\nGame Link cable.
+200756	Blue Army is utterly defeated.
+20076C	Blue Army wins!
+200782	Start the game with these settings.
+2007A2	Choose who controls Blue Army.
+2007BE	Choose who controls Red Army.
+2007DA	Raises the starting mana.
+2007F2	Lowers the starting mana.
+20080A	Raises the mana from towns and castles.
+20082A	Lowers the mana from towns and castles.
+20084A	Blue Army
+200854	Computer
+200862	Starting mana:
+20086E	Mana from bases:
+200880	Map:
+20088C	Player 1
+20089A	Player 2
+2008A8	Red Army
+2008B2	Bases:
+2008C4	Choosing a map
+2008DE	Map size
+2008EC	×
+2008F4	A Button: OK   B Button: Cancel\nL and R Buttons: Change map
+20093E	Red Army is utterly defeated.
+200954	Red Army wins!
+20096A	Setting the match rules

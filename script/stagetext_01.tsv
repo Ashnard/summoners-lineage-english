@@ -1,0 +1,360 @@
+1F9944	Dwarf Army
+1F9950	Dark Lord's Army
+1F995C	Ninja Army
+1F9968	Spirit Army
+1F9974	Mage Corps
+1F997E	Bandits
+1F998A	Fairy Army
+1F9996	Local Forces
+1F99A2	The player dies
+1F99B4	Defeat all enemies
+1F99EC	Defeat the Dark Lord
+1F99F8	The player dies\nBelga or Bolga dies
+1F9A2A	The player dies\nElmira dies
+1F9A4C	Defeat the Dryad
+1F9A5E	The player dies\nMark dies
+1F9A7E	Defeat Sylph
+1F9A9E	Defeat Undine
+1F9AB2	The player dies\nEnemies remain after turn 20
+1F9AEA	Defeat all enemies within 20 turns
+1F9B0A	The player dies\nGnome dies
+1F9B2A	Defeat Alf
+1F9B38	The player dies\nMagic circle on the right ship\nnot taken by the start of turn 7\nAll the port guards die
+1F9B92	Defeat Oik with 3 or more guards alive
+1F9BB8	Defeat Oik (Orc)
+1F9BE2	Defeat Nieg (Nidhogg)
+1F9C12	Defeat Cers with Tain still alive
+1F9C34	Defeat Cers (Cerberus)
+1F9C82	Player reaches the southwest house
+1F9CB6	Defeat Maxwell, then Oik
+1F9CF0	The player dies\nAll neutral Monks die
+1F9D14	Defeat Leesis (Vampire)
+1F9D46	Defeat Gudel with Elfie still alive
+1F9D68	Defeat Gudel (Grendel)
+1F9DCA	Defeat the Ninja Lord (Ninja Master)
+1F9DFA	Defeat Cers with all the Ninja alive
+1F9E48	Take every magic circle
+1F9E80	The player dies\nLeesis is alive at the start of turn 31
+1F9EB4	Defeat the real Leesis (Vampire)\nwithin 30 turns
+1F9EFE	Defeat all enemy units
+1F9F4E	Defeat Medibel (Medusa)
+1FA040	Defeat the Summoner
+1FA062	Defeat Gremlin Lair
+1FA08A	Defeat Pluto
+1FA0AC	Defeat every Shadow
+1FA0D2	Player reaches the central fort
+1FA0F2	The player dies\nAll the Unicorns die
+1FA116	Defeat every Griffin
+1FA13E	Defeat Origin
+1FA160	Defeat the enemy player
+1FA174	Atk: 
+1FA17C	 was burned.
+1FA192	Choose the units\nto take with you.
+1FA1BA	<00> changed class\nto <00>!<E>
+1FA1DC	Choose a class.
+1FA200	 retreated.
+1FA212	Def: 
+1FA21A	 was equipped.
+1FA22C	 was frozen.
+1FA23E	Got the armor <02>!<E>
+1FA260	Got the relic <03>!<E>
+1FA282	Got the pact ring <04>!<E>
+1FA2AA	 obtained!
+1FA2BA	Got the accessory <02>!<E>
+1FA2DE	Got the summon ring <02>!<E>
+1FA304	Got the weapon <02>!<E>
+1FA326	Remove
+1FA332	Maps cleared:
+1FA344	Allied units:
+1FA356	Active
+1FA35E	Start from the beginning
+1FA390	: make a pact?
+1FA3A2	: use for the pact
+1FA3B4	No pact
+1FA3C0	Left:
+1FA3CC	Use it on whom?
+1FA3EA	Play through the game\nalong with the story
+1FA412	Choose a map and play\na versus match
+1FA432	View the data of every\nunit you have obtained
+1FA458	Trade units and items\nwith a Game Link cable
+1FA488	Erase all save data and\nreset it to its first state
+1FA4B4	 Lester
+1FA4C0	Neutral
+1FA4C8	No class to\nchange to.
+1FA4EA	You have no ring for this pact.
+1FA50C	Can't learn any more skills.\nChoose a skill to forget.
+1FA54E	 was paralyzed.
+1FA57C	Player's Army
+1FA58A	 was poisoned.
+1FA59E	 was removed.
+1FA5B0	Name:
+1FA5B8	 
+1FA5BC	Units in guide:
+1FA5CE	<00> was summoned!<E>
+1FA5E4	Couldn't steal anything!!
+1FA5F6	 was stolen!!
+1FA604	 was petrified.
+1FA616	Shows the guide in order\nof the units' races.
+1FA63E	Shows the guide in order\nof the units' names.
+1FA666	Shows the guide in order\nof the units' numbers.
+1FA68E	 
+1FA692	Waiting for the\nother player
+1FA6AE	You can't trade those!
+1FA6CE	Trade complete!
+1FA6DA	Got a new relic!<E>
+1FA6F6	Trade the relics for fusing\nthat you have.
+1FA71E	Got a new item!<E>
+1FA73E	Trade the items and\nequipment that you have.
+1FA768	Press the A Button to start\nlinking, or the B Button\nto cancel.
+1FA7B0	Got a new unit!<E>
+1FA7D0	Trade the units\nthat you have.
+1FA7F4	Trading...
+1FA806	Entering Trade Mode will erase your\nsuspended game. Is that all right?
+1FA854	Fusing is complete.\nYou can now change class.<E>
+1FA898	Fusing is complete.<E>
+1FA8B0	Defense can't go any higher.
+1FA8D0	HP can't go any higher.
+1FA8EE	Move can't go any higher.
+1FA90E	Attack can't go any higher.
+1FA92E	<00> and <00>\nsplit up.<E>
+1FA94A	<00> and <00>\njoined up.<E>
+1FA966	Choose this party's leader.\nAttacks first in battle.
+1FA9AC	Choose the next unit.\nAttacks second in battle.
+1FA9E8	Choose the last unit.\nAttacks last in battle.
+1FAA24	Choose the unit to split off.
+1FAA48	B: Cancel
+1FAA58	B: Reset
+1FAA66	Linking
+1FAA6E	The link isn't ready
+1FAA88	Link error
+1FAAA8	Link error: too many systems
+1FAACA	The link modes don't match
+1FAAF0	Press the A Button to start linking.\nCheck the Game Link cable, then\npress the A Button.
+1FAB44	...
+1FAB4C	Waiting for the other player
+1FAB66	Fully restores your HP when you\nkill an enemy.
+1FAB8C	50% chance of inflicting Bind on a\ntarget you hit.
+1FABCA	25% chance of inflicting Burn on a\ntarget you hit.
+1FAC08	35% chance of inflicting Charm on\na target you hit.
+1FAC46	40% chance of inflicting Confusion\non a target you hit.
+1FAC84	15% chance of inflicting Freeze on\na target you hit.
+1FACC2	15% chance of inflicting Paralysis\non a target you hit.
+1FAD00	20% chance of inflicting Poison on\na target you hit.
+1FAD3C	10% chance of inflicting Stone on\na target you hit.
+1FAD7A	60% chance of inflicting Sleep on\na target you hit.
+1FADB8	Damage taken becomes x0.6 for\neach member of your own party.
+1FADF2	Success: Attack is x1.5 and you can't\nbe countered. Failure: you take every\ncounter from the enemy party.
+1FAE5C	Attack is x2, but Defense is x0.5.
+1FAE88	Restores your HP by 25% of the\ndamage you deal.
+1FAEBE	At the start of battle, 50% chance of\nturning your tile and the enemy's to\nDark for that battle.
+1FAF22	At the start of battle, 50% chance of\nturning your tile and the enemy's to\nEarth for that battle.
+1FAF86	At the start of battle, 50% chance of\nturning your tile and the enemy's to\nFire for that battle.
+1FAFEA	At the start of battle, 50% chance of\nturning your tile and the enemy's to\nThunder for that battle.
+1FB04E	At the start of battle, 50% chance of\nturning your tile and the enemy's to\nNeutral for that battle.
+1FB0B2	At the start of battle, 50% chance of\nturning your tile and the enemy's to\nLight for that battle.
+1FB116	At the start of battle, 50% chance of\nturning your tile and the enemy's to\nWater for that battle.
+1FB17A	At the start of battle, 50% chance of\nturning your tile and the enemy's to\nWind for that battle.
+1FB1DE	Success: nullifies damage and\nreflects it at the enemy. Failure:\ndamage taken is x1.2.
+1FB23C	Cures an ally of Burn. Can't attack\nenemies.
+1FB272	Cures an ally of Freeze. Can't\nattack enemies.
+1FB2A8	Cures an ally of Paralysis. Can't\nattack enemies.
+1FB2DE	Cures an ally of Poison. Can't\nattack enemies.
+1FB310	Cures an ally of Stone. Can't\nattack enemies.
+1FB346	70% chance of instant death\nagainst demi-humans. Deals no\ndamage.
+1FB37C	70% chance of instant death\nagainst constructs. Deals no\ndamage.
+1FB3B6	Instant death: 70% against Dark,\n10% against others, with a 10%\nrisk of dying yourself. No damage.
+1FB422	Instant death: 70% against Earth,\n10% against others, with a 10% risk\nof dying yourself. No damage.
+1FB48E	70% chance of instant death\nagainst female fighters. Deals no\ndamage.
+1FB4C6	70% chance of instant death\nagainst male fighters. Deals no\ndamage.
+1FB4FE	Instant death: 70% against Fire,\n10% against others, with a 10%\nrisk of dying yourself. No damage.
+1FB56A	70% chance of instant death\nagainst beasts. Deals no damage.
+1FB59E	70% chance of instant death\nagainst giants. Deals no damage.
+1FB5D4	Instant death: 70% against Thunder,\n10% against others, with a 10% risk\nof dying yourself. No damage.
+1FB640	70% chance of instant death\nagainst female mages. Deals no\ndamage.
+1FB67A	70% chance of instant death\nagainst male mages. Deals no\ndamage.
+1FB6B4	Instant death: 70% against Neutral,\n10% against others, with a 10% risk\nof dying yourself. No damage.
+1FB720	Instant death: 70% against Light,\n10% against others, with a 10%\nrisk of dying yourself. No damage.
+1FB78C	70% chance of instant death\nagainst dragons. Deals no damage.
+1FB7C0	70% chance of instant death\nagainst spirits. Deals no damage.
+1FB7F6	70% chance of instant death\nagainst undead. Deals no damage.
+1FB82C	70% chance of instant death\nagainst priests. Deals no damage.
+1FB862	70% chance of instant death\nagainst angels and devils. Deals\nno damage.
+1FB89C	70% chance of instant death\nagainst thieves. Deals no damage.
+1FB8D2	Instant death: 70% against Water,\n10% against others, with a 10% risk\nof dying yourself. No damage.
+1FB93E	Instant death: 70% against Wind,\n10% against others, with a 10%\nrisk of dying yourself. No damage.
+1FB9AA	70% chance of instant death\nagainst fairies. Deals no damage.
+1FB9E0	Can't be put in the Bind state.
+1FB9FC	Can't be put in the Burn state.
+1FBA18	Can't be put in the Charm state.
+1FBA34	Halves damage taken from Dark\nattacks.
+1FBA62	Nullifies Dark attacks. Damage\ntaken from Light attacks is\ndoubled.
+1FBAAC	50% chance of avoiding instant\ndeath.
+1FBAE2	Can't be put in the Confusion\nstate.
+1FBAFE	Halves damage taken from Earth\nattacks.
+1FBB2C	Nullifies Earth attacks. Damage\ntaken from Wind attacks is\ndoubled.
+1FBB76	Halves damage taken from Fire\nattacks.
+1FBBA4	Nullifies Fire attacks. Damage\ntaken from Water attacks is\ndoubled.
+1FBBEE	Can't be put in the Freeze state.
+1FBC0A	Halves damage taken from\nThunder attacks.
+1FBC38	Nullifies Thunder attacks. Damage\ntaken from Neutral attacks is\ndoubled.
+1FBC82	Halves damage taken from magic.
+1FBCA4	50% chance of nullifying a magic\nattack.
+1FBCD2	Halves damage taken from\nNeutral attacks.
+1FBD00	Nullifies Neutral attacks. Damage\ntaken from Thunder attacks is\ndoubled.
+1FBD4A	Can't be put in the Paralysis\nstate.
+1FBD66	Can't be put in the Poison state.
+1FBD80	Halves damage taken from Light\nattacks.
+1FBDAE	Nullifies Light attacks. Damage\ntaken from Dark attacks is\ndoubled.
+1FBDF8	Can't be put in the Stone state.
+1FBE14	Halves all damage except from\nmagic.
+1FBE3A	50% chance of nullifying any\nattack except magic.
+1FBE68	Halves damage taken from Water\nattacks.
+1FBE96	Nullifies Water attacks. Damage\ntaken from Fire attacks is\ndoubled.
+1FBEE0	Halves damage taken from Wind\nattacks.
+1FBF0E	Nullifies Wind attacks. Damage\ntaken from Earth attacks is\ndoubled.
+1FBF58	Can't be put in the Sleep state.
+1FBF74	Attacks twice in a row for x0.6\ndamage. Lowers the chance of a\ncritical hit.
+1FBFC0	15% chance of evading an attack.
+1FBFE0	50% chance of evading a ranged\nattack.
+1FC006	50% chance of evading an attack\non the whole party.
+1FC02A	When you die, 20% chance of\nkilling whoever killed you.
+1FC05C	Attacks first, even when\ndefending. (If both have this, the\nattacking side goes first.)
+1FC098	Attack becomes x0.7 for each\nmember of the enemy party.
+1FC0C8	Restores 50% of an ally's HP.\nCan't attack enemies.
+1FC104	Fully restores an ally's HP. Can't\nattack enemies.
+1FC140	Restores 20% of an ally's HP.\nCan't attack enemies.
+1FC17C	At the start of battle, Attack of\nall allied demi-humans becomes\nx1.2.
+1FC1BA	Damage taken by all allied units is\nreduced by 5%.
+1FC1EE	At the start of battle, Attack of\nall allied constructs becomes x1.2.
+1FC230	At the start of battle, Attack of\nall allied Dark units becomes x1.2.
+1FC26E	At the start of battle, Attack of\nall Dark units on both sides\nbecomes x1.5.
+1FC2AA	At the start of battle, Attack of\nall allied Earth units becomes\nx1.2.
+1FC2E8	At the start of battle, Attack of\nall Earth units on both sides\nbecomes x1.5.
+1FC324	At the start of battle, Attack of\nall allied female fighters becomes\nx1.2.
+1FC364	At the start of battle, Attack of\nall allied male fighters becomes\nx1.2.
+1FC3A4	At the start of battle, Attack of\nall allied Fire units becomes x1.2.
+1FC3E2	At the start of battle, Attack of\nall Fire units on both sides\nbecomes x1.5.
+1FC41E	At the start of battle, Attack of\nall allied beasts becomes x1.2.
+1FC45A	At the start of battle, Attack of\nall allied giants becomes x1.2.
+1FC498	At the start of battle, Attack of\nall allied Thunder units becomes\nx1.2.
+1FC4D6	At the start of battle, Attack of\nall Thunder units on both sides\nbecomes x1.5.
+1FC512	At the start of battle, Attack of\nall allied female mages becomes\nx1.2.
+1FC554	At the start of battle, Attack of\nall allied male mages becomes\nx1.2.
+1FC596	Damage taken by units within 1\ntile is reduced by 20%.
+1FC5D4	At the start of battle, Attack of\nall allied Neutral units becomes\nx1.2.
+1FC612	At the start of battle, Attack of\nall Neutral units on both sides\nbecomes x1.5.
+1FC64E	At the start of battle, Attack of\nall allied Light units becomes x1.2.
+1FC68C	At the start of battle, Attack of\nall Light units on both sides\nbecomes x1.5.
+1FC6C8	At the start of battle, Attack of\nall allied dragons becomes x1.2.
+1FC704	At the start of battle, Attack of\nall allied spirits becomes x1.2.
+1FC742	At the start of battle, Attack of\nall allied undead becomes x1.2.
+1FC780	At the start of battle, Attack of\nall allied priests becomes x1.2.
+1FC7BE	At the start of battle, Attack of\nall allied angels and devils\nbecomes x1.2.
+1FC800	At the start of battle, Attack of\nall allied thieves becomes x1.2.
+1FC83E	At the start of battle, Attack of\nall allied Water units becomes\nx1.2.
+1FC87C	At the start of battle, Attack of\nall Water units on both sides\nbecomes x1.5.
+1FC8B8	At the start of battle, Attack of\nall allied Wind units becomes x1.2.
+1FC8F6	At the start of battle, Attack of\nall Wind units on both sides\nbecomes x1.5.
+1FC932	At the start of battle, Attack of\nall allied fairies becomes x1.2.
+1FC970	Raises the chance of a critical hit.
+1FC98E	Damage taken is x1/4 and your\nstate can't change, but you can't\nattack.
+1FC9DC	Extends ranged abilities to the\ntarget's party and to all parties\nnext to it.
+1FCA40	Ranged attack on a chosen unit\nwithin 3 tiles. Can't be countered.
+1FCA84	Ranged attack on a unit 4 or 5 tiles\naway. Can't be countered. Damage\ntaken in normal battle is x1.5.
+1FCAF2	Cures a chosen unit within 5 tiles\nof Burn.
+1FCB2A	Cures a chosen unit within 5 tiles\nof Freeze.
+1FCB62	Cures a chosen unit within 5 tiles\nof Paralysis.
+1FCB9A	Cures a chosen unit within 5 tiles\nof Poison.
+1FCBD0	Cures a chosen unit within 5 tiles\nof Stone.
+1FCC08	Extends ranged abilities to the\ntarget's whole party.
+1FCC44	Restores 50% of the HP of a\nchosen unit within 5 tiles.
+1FCC82	Restores all HP of a chosen unit\nwithin 5 tiles.
+1FCCBC	Restores 20% of the HP of a\nchosen unit within 5 tiles.
+1FCCFA	Can warp to Dark tiles within 10\ntiles. Move for normal movement\nbecomes 1.
+1FCD4C	Can warp to Earth tiles within 10\ntiles. Move for normal movement\nbecomes 1.
+1FCD9E	Can warp to Fire tiles within 10\ntiles. Move for normal movement\nbecomes 1.
+1FCDF0	Can warp to Thunder tiles within\n10 tiles. Move for normal\nmovement becomes 1.
+1FCE42	Can warp to Neutral tiles within\n10 tiles. Move for normal\nmovement becomes 1.
+1FCE94	Can warp to Light tiles within 10\ntiles. Move for normal movement\nbecomes 1.
+1FCEE6	Can warp to Water tiles within 10\ntiles. Move for normal movement\nbecomes 1.
+1FCF38	Can warp to Wind tiles within 10\ntiles. Move for normal movement\nbecomes 1.
+1FCF8A	Attacks all enemies for x0.4\ndamage. Lowers the chance of a\ncritical hit.
+1FCFD4	Attack is x1.5 when you have no\nitem equipped.
+1FD00E	Attack against demi-humans\nbecomes x1.5.
+1FD03E	Attack is x2 against demi-humans,\nbut x0.5 against all other races.
+1FD08C	Attack against constructs\nbecomes x1.5.
+1FD0C0	Attack is x2 against constructs,\nbut x0.5 against all other races.
+1FD112	Attack against Dark units\nbecomes x1.5.
+1FD13C	Attack is x2 against Dark units,\nbut x0.5 against Light units.
+1FD184	Attack against Earth units\nbecomes x1.5.
+1FD1AE	Attack is x2 against Earth units,\nbut x0.5 against Wind units.
+1FD1F6	Attack against female fighters\nbecomes x1.5.
+1FD228	Attack is x2 against female\nfighters, but x0.5 against all\nother races.
+1FD278	Attack against male fighters\nbecomes x1.5.
+1FD2AA	Attack is x2 against male\nfighters, but x0.5 against all\nother races.
+1FD2FA	Attack against Fire units becomes\nx1.5.
+1FD324	Attack is x2 against Fire units,\nbut x0.5 against Water units.
+1FD36C	Attack against beasts becomes\nx1.5.
+1FD39A	Attack is x2 against beasts, but\nx0.5 against all other races.
+1FD3E6	Attack against giants becomes\nx1.5.
+1FD416	Attack is x2 against giants, but\nx0.5 against all other races.
+1FD464	Attack against Thunder units\nbecomes x1.5.
+1FD48E	Attack is x2 against Thunder\nunits, but x0.5 against Neutral\nunits.
+1FD4D6	Attack against female mages\nbecomes x1.5.
+1FD50A	Attack is x2 against female\nmages, but x0.5 against all other\nraces.
+1FD55C	Attack against male mages\nbecomes x1.5.
+1FD590	Attack is x2 against male mages,\nbut x0.5 against all other races.
+1FD5E2	Attack against Neutral units\nbecomes x1.5.
+1FD60C	Attack is x2 against Neutral\nunits, but x0.5 against Thunder\nunits.
+1FD654	Attack against Light units\nbecomes x1.5.
+1FD67E	Attack is x2 against Light units,\nbut x0.5 against Dark units.
+1FD6C6	Attack against dragons becomes\nx1.5.
+1FD6F4	Attack is x2 against dragons, but\nx0.5 against all other races.
+1FD740	Attack against spirits becomes\nx1.5.
+1FD770	Attack is x2 against spirits, but\nx0.5 against all other races.
+1FD7BE	Attack against undead becomes\nx1.5.
+1FD7EE	Attack is x2 against undead, but\nx0.5 against all other races.
+1FD83C	Attack against priests becomes\nx1.5.
+1FD86C	Attack is x2 against priests, but\nx0.5 against all other races.
+1FD8BA	Attack against angels and devils\nbecomes x1.5.
+1FD8EE	Attack is x2 against angels and\ndevils, but x0.5 against all other\nraces.
+1FD940	Attack against thieves becomes\nx1.5.
+1FD970	Attack is x2 against thieves, but\nx0.5 against all other races.
+1FD9BE	Attack against Water units\nbecomes x1.5.
+1FD9E8	Attack is x2 against Water units,\nbut x0.5 against Fire units.
+1FDA30	Attack against Wind units becomes\nx1.5.
+1FDA5A	Attack is x2 against Wind units,\nbut x0.5 against Earth units.
+1FDAA2	Attack against fairies becomes\nx1.5.
+1FDAD2	Attack is x2 against fairies, but\nx0.5 against all other races.
+1FDB20	70% chance of taking a fatal blow\nin place of a member of your\nparty.
+1FDB68	Deals 20% of the damage you\ntake back to the enemy, except\nfor ranged attacks.
+1FDBAE	Restores 25% of your HP every\nturn.
+1FDBD2	25% chance of reviving a fallen\nally at the end of battle.
+1FDC0E	When you die, 20% chance of\ncoming back with 1 HP at the end\nof battle.
+1FDC4C	20% chance of stealing an item,\nwith an attack for x0.5 damage.
+1FDC8E	Attack: +5% for each Dark tile\nyour army stands on, -5% for\neach Light tile.
+1FDCEE	Attack: +5% for each Earth tile\nyour army stands on, -5% for\neach Wind tile.
+1FDD4E	Attack: +5% for each Fire tile\nyour army stands on, -5% for\neach Water tile.
+1FDDAE	Attack: +5% for each Thunder tile\nyour army stands on, -5% for\neach Neutral tile.
+1FDE0E	Attack: +5% for each Neutral tile\nyour army stands on, -5% for\neach Thunder tile.
+1FDE6E	Attack: +5% for each Light tile\nyour army stands on, -5% for\neach Dark tile.
+1FDECE	Attack: +5% for each Water tile\nyour army stands on, -5% for\neach Fire tile.
+1FDF2E	Attack: +5% for each Wind tile\nyour army stands on, -5% for\neach Earth tile.
+1FDF8E	Damage taken: -5% for each Dark\ntile your army stands on, +5% for\neach Light tile.
+1FDFF4	Damage taken: -5% for each Earth\ntile your army stands on, +5% for\neach Wind tile.
+1FE05A	Damage taken: -5% for each Fire\ntile your army stands on, +5% for\neach Water tile.
+1FE0C0	Damage taken: -5% for each\nThunder tile your army stands on,\n+5% for each Neutral tile.
+1FE126	Damage taken: -5% for each\nNeutral tile your army stands on,\n+5% for each Thunder tile.
+1FE18C	Damage taken: -5% for each Light\ntile your army stands on, +5% for\neach Dark tile.
+1FE1F2	Damage taken: -5% for each Water\ntile your army stands on, +5% for\neach Fire tile.
+1FE258	Damage taken: -5% for each Wind\ntile your army stands on, +5% for\neach Earth tile.
+1FE2BE	Attack is x1.5 in your own phase,\nbut x0.7 in the enemy's phase.
+1FE30C	When you die, your party's HP is\nfully restored, its Attack is x2\nand damage taken is x1/2.
+1FE36E	If you kill an enemy, you revive\nat the end of battle even if you\ndie in it.
+1FE3B4	40% chance of stealing an item\ninstead of attacking.
+1FE3E4	Success: Attack and Defense are\nx2. Failure: Attack and Defense\nare x0.5.
+1FE430	You deal no damage in your own\nphase, but Attack is x2 in the\nenemy's phase.
+1FE482	Chance of inflicting ailments rises\nby 10%.
+1FE4A2	Chance of inflicting ailments rises\nby 50%, but you deal no damage.
+1FE4DE	Chance of inflicting ailments on\nDark units rises by 30%.
+1FE50E	Chance of inflicting ailments is\n100% on Dark units, but 0% on all\nothers.

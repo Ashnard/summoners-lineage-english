@@ -1,0 +1,14 @@
+# The game, anything built from it, and dumped text
+*.gba
+*.sav
+*.bps
+/build/
+/work/
+
+# Local tools and assistant files
+/.local/
+/.agents/
+/.claude/
+/skills-lock.json
+__pycache__/
+*.pyc

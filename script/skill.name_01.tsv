@@ -1,0 +1,276 @@
+286F3C	Slash
+286F70	Thrust
+286FA4	Claw
+286FD8	Fang
+28700C	Club
+287040	Magic
+287074	Blow
+2870A8	Axe
+2870DC	Whip
+287110	Breath
+287144	Bow
+2872B0	Voice
+2872E4	Neutral Terrain
+287318	Earth Terrain
+28734C	Water Terrain
+287380	Fire Terrain
+2873B4	Wind Terrain
+2873E8	Thunder Terrain
+28741C	Light Terrain
+287450	Dark Terrain
+287484	Fighter M Rally
+2874B8	Fighter F Rally
+2874EC	Priest Rally
+287520	Mage M Rally
+287554	Mage F Rally
+287588	Thief Rally
+2875BC	Fairy Rally
+2875F0	Demi-human Rally
+287624	Beast Rally
+287658	Giant Rally
+28768C	Dragon Rally
+2876C0	Undead Rally
+2876F4	Spirit Rally
+287728	Construct Rally
+28775C	Angel/Devil Rally
+287790	Neutral Rally 1
+2877C4	Earth Rally 1
+2877F8	Water Rally 1
+28782C	Fire Rally 1
+287860	Wind Rally 1
+287894	Thunder Rally 1
+2878C8	Light Rally 1
+2878FC	Dark Rally 1
+287930	Neutral Rally 2
+287964	Earth Rally 2
+287998	Water Rally 2
+2879CC	Fire Rally 2
+287A00	Wind Rally 2
+287A34	Thunder Rally 2
+287A68	Light Rally 2
+287A9C	Dark Rally 2
+287AD0	EXP Up 1
+287B04	EXP Up 2
+287B38	First Strike
+287B6C	Double Attack
+287BA0	Attack All
+287BD4	Neutral Strike 1
+287C08	Earth Strike 1
+287C3C	Water Strike 1
+287C70	Fire Strike 1
+287CA4	Wind Strike 1
+287CD8	Thunder Strike 1
+287D0C	Light Strike 1
+287D40	Dark Strike 1
+287D74	Neutral Strike 2
+287DA8	Earth Strike 2
+287DDC	Water Strike 2
+287E10	Fire Strike 2
+287E44	Wind Strike 2
+287E78	Thunder Strike 2
+287EAC	Light Strike 2
+287EE0	Dark Strike 2
+287F14	Fighter M Strike 1
+287F48	Fighter F Strike 1
+287F7C	Priest Strike 1
+287FB0	Mage M Strike 1
+287FE4	Mage F Strike 1
+288018	Thief Strike 1
+28804C	Fairy Strike 1
+288080	Demi-human Strike 1
+2880B4	Beast Strike 1
+2880E8	Giant Strike 1
+28811C	Dragon Strike 1
+288150	Undead Strike 1
+288184	Spirit Strike 1
+2881B8	Construct Strike 1
+2881EC	Angel/Devil Strike 1
+288220	Fighter M Strike 2
+288254	Fighter F Strike 2
+288288	Priest Strike 2
+2882BC	Mage M Strike 2
+2882F0	Mage F Strike 2
+288324	Thief Strike 2
+288358	Fairy Strike 2
+28838C	Demi-human Strike 2
+2883C0	Beast Strike 2
+2883F4	Giant Strike 2
+288428	Dragon Strike 2
+28845C	Undead Strike 2
+288490	Spirit Strike 2
+2884C4	Construct Strike 2
+2884F8	Angel/Devil Strike 2
+28852C	Critical Up
+288560	Berserk
+288594	Transform
+2885C8	Back Attack
+2885FC	Group Fighter
+288630	Charge
+288664	Neutral Rule Atk
+288698	Earth Rule Atk
+2886CC	Water Rule Atk
+288700	Fire Rule Atk
+288734	Wind Rule Atk
+288768	Thunder Rule Atk
+28879C	Light Rule Atk
+2887D0	Dark Rule Atk
+288804	Unarmed Boost
+288838	Item Power x1.5
+28886C	Neutral Death
+2888A0	Earth Death
+2888D4	Water Death
+288908	Fire Death
+28893C	Wind Death
+288970	Thunder Death
+2889A4	Light Death
+2889D8	Dark Death
+288A0C	Fighter M Death
+288A40	Fighter F Death
+288A74	Priest Death
+288AA8	Mage M Death
+288ADC	Mage F Death
+288B10	Thief Death
+288B44	Fairy Death
+288B78	Demi-human Death
+288BAC	Beast Death
+288BE0	Giant Death
+288C14	Dragon Death
+288C48	Undead Death
+288C7C	Spirit Death
+288CB0	Construct Death
+288CE4	Angel/Devil Death
+288D18	Steal
+288D4C	Rob
+288D80	Trapper
+288DB4	Heal
+288DE8	Greater Heal
+288E1C	Full Heal
+288E50	Cure Stone
+288E84	Cure Freeze
+288EB8	Cure Poison
+288EEC	Cure Burn
+288F20	Cure Paralysis
+288F54	Ailment Up 1
+288F88	Ailment Up 2
+288FBC	Neutral Ailment 1
+288FF0	Earth Ailment 1
+289024	Water Ailment 1
+289058	Fire Ailment 1
+28908C	Wind Ailment 1
+2890C0	Thunder Ailment 1
+2890F4	Light Ailment 1
+289128	Dark Ailment 1
+28915C	Neutral Ailment 2
+289190	Earth Ailment 2
+2891C4	Water Ailment 2
+2891F8	Fire Ailment 2
+28922C	Wind Ailment 2
+289260	Thunder Ailment 2
+289294	Light Ailment 2
+2892C8	Dark Ailment 2
+2892FC	Inflict Stone
+289330	Inflict Freeze
+289364	Inflict Poison
+289398	Inflict Burn
+2893CC	Inflict Paralysis
+289400	Inflict Charm
+289434	Inflict Confusion
+289468	Inflict Bind
+28949C	Inflict Sleep
+2894D0	Drain Blood
+289504	Absorb
+289538	Absorb Soul
+28956C	Resist Neutral 1
+2895A0	Resist Earth 1
+2895D4	Resist Water 1
+289608	Resist Fire 1
+28963C	Resist Wind 1
+289670	Resist Thunder 1
+2896A4	Resist Light 1
+2896D8	Resist Dark 1
+28970C	Resist Neutral 2
+289740	Resist Earth 2
+289774	Resist Water 2
+2897A8	Resist Fire 2
+2897DC	Resist Wind 2
+289810	Resist Thunder 2
+289844	Resist Light 2
+289878	Resist Dark 2
+2898AC	Resist Stone
+2898E0	Resist Freeze
+289914	Resist Poison
+289948	Resist Burn
+28997C	Resist Paralysis
+2899B0	Resist Charm
+2899E4	Resist Confusion
+289A18	Resist Bind
+289A4C	Resist Sleep
+289A80	Resist Death
+289AB4	Resist Magic 1
+289AE8	Resist Magic 2
+289B1C	Resist Physical 1
+289B50	Resist Physical 2
+289B84	Evade
+289BB8	Protect
+289BEC	Counter
+289C20	Evade All-Atk
+289C54	Evade Ranged
+289C88	Take Along
+289CBC	Sacrifice
+289CF0	Iron Wall
+289D24	Reflect
+289D58	Rebirth
+289D8C	Revive
+289DC0	Lone Defense
+289DF4	Neutral Rule Def
+289E28	Earth Rule Def
+289E5C	Water Rule Def
+289E90	Fire Rule Def
+289EC4	Wind Rule Def
+289EF8	Thunder Rule Def
+289F2C	Light Rule Def
+289F60	Dark Rule Def
+289F94	Ranged Party
+289FC8	Ranged Area
+289FFC	Ranged Atk 1
+28A030	Ranged Atk 2
+28A064	Ranged Heal
+28A098	Ranged Greater Heal
+28A0CC	Ranged Full Heal
+28A100	Ranged Cure Stone
+28A134	Ranged Cure Freeze
+28A168	Ranged Cure Poison
+28A19C	Ranged Cure Burn
+28A1D0	Ranged Cure Paralysis
+28A204	Ranged Atk 1 Party
+28A238	Ranged Atk 2 Party
+28A26C	Ranged Heal Party
+28A2A0	Ranged Greater Heal Party
+28A2D4	Ranged Full Heal Party
+28A308	Ranged Cure Stone Party
+28A33C	Ranged Cure Freeze Party
+28A370	Ranged Cure Poison Party
+28A3A4	Ranged Cure Burn Party
+28A3D8	Ranged Cure Paralysis Party
+28A40C	Ranged Atk 1 Area
+28A440	Ranged Atk 2 Area
+28A474	Ranged Heal Area
+28A4A8	Ranged Greater Heal Area
+28A4DC	Ranged Full Heal Area
+28A510	Ranged Cure Stone Area
+28A544	Ranged Cure Freeze Area
+28A578	Ranged Cure Poison Area
+28A5AC	Ranged Cure Burn Area
+28A5E0	Ranged Cure Paralysis Area
+28A614	Close Support
+28A648	Full Support
+28A67C	Neutral Warp
+28A6B0	Earth Warp
+28A6E4	Water Warp
+28A718	Fire Warp
+28A74C	Wind Warp
+28A780	Thunder Warp
+28A7B4	Light Warp
+28A7E8	Dark Warp
+28A81C	Regenerate
+28A850	Failure
