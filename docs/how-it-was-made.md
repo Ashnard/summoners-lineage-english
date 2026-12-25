@@ -82,11 +82,11 @@ still the AI checking its own work, not a review by a person. It also turned up 
   that line and so overwrote the commands in two scenes, both where you find a ring. In the emulator the first one
   froze. The entry is gone, the scene now runs as it does in the Japanese game, and a check of every pointer found no
   other case.
-
 - When you receive an item, its icon covered the word "Got". The Japanese line starts with a gap for the icon, and the
   translation had dropped it. The scene test showed this, and the gap is back in all six messages of that kind.
 
 ## Doing it again
 
 See "Building from source" in the [README](../README.md#building-from-source). To work on the text, edit the files in
-`script/`. Each line is an address, a tab and the English. `python tools/dump.py` writes the Japanese to `work/`, which git ignores.
+`script/`. Each line is an address, a tab and the English. `python tools/dump.py` writes the Japanese to
+`work/`, which git ignores. `python tools/release.py VERSION` builds everything again and packs the release zip.
