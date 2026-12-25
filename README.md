@@ -37,7 +37,7 @@ already patched one.
 
 ## Status
 
-**Release candidate (v1.0-rc1).** All the text and graphics we know of are translated, but nobody has played the whole
+**Beta (v1.0-beta).** All the text and graphics we know of are translated, but nobody has played the whole
 game in English yet.
 
 | Part | Status |

@@ -1,6 +1,6 @@
 """Build everything again and pack the release zip: the patch, a short text file and the licence.
 
-    python tools/release.py 1.0-rc1
+    python tools/release.py 1.0-beta
 
 Stops if the README does not name this version or lists other checksums than the ROM just built.
 """
@@ -56,7 +56,7 @@ def sums(data):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("version", help="for example 1.0-rc1")
+    ap.add_argument("version", help="for example 1.0-beta")
     version = ap.parse_args().version
     for tool in ("build.py", "patch.py"):
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", tool)], check=True)
