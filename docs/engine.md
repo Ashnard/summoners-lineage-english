@@ -30,6 +30,15 @@ Story lines are moved to the new half of the ROM and their pointers changed. Nam
 there is no pointer. If the English does not fit the field, the field holds one `Exxx` code instead and the text is
 stored elsewhere.
 
+A save file keeps each unit's name as it was in its field, so it can hold an `Exxx` code. The codes of unit, class and
+character names are therefore fixed in [`tools/saved_codes.tsv`](../tools/saved_codes.tsv), and the build gives other
+texts the codes in between.
+
+The trade screens copy an item or material description into a buffer of 84 bytes before drawing it. English does not
+fit there, so the copy keeps the `Exxx` code instead of the text. Those descriptions have two codes in a row: the
+plain text, then the same text with line breaks for the 120-pixel box. The copy routine (`wrap` in `asm/text.s`) adds
+1 to pick the second. The build stops if a description needs more than 4 lines there.
+
 ## Variable-width font
 
 The game draws every character 12 pixels wide. [`asm/text.s`](../asm/text.s) replaces the glyph routine at `0x49A0`

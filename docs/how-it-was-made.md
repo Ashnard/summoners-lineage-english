@@ -59,6 +59,12 @@ carried out the same script commands in the same order. This showed 3,949 of the
 through screenshots of them. It is not the same as playing: no battles were fought, and the scenes did not follow from
 one another as they do in the real game.
 
+After the first beta, three more checks were run: a new scan for leftover Japanese, a comparison of every text's width
+with its box, and a count of the menu text that test runs had put on screen. Every item, relic, ring and skill
+description was opened, and nearly every creature in the guide. About 1,850 of the 3,000 menu texts were seen. The
+rest, such as most creature descriptions and many battle skill names, were only checked for language and width. What
+these checks found is listed below.
+
 ### 6. A second pass
 
 The AI then read the whole English text again next to the Japanese. No line needed retranslating for its meaning. The
@@ -84,6 +90,16 @@ still the AI checking its own work, not a review by a person. It also turned up 
   other case.
 - When you receive an item, its icon covered the word "Got". The Japanese line starts with a gap for the icon, and the
   translation had dropped it. The scene test showed this, and the gap is back in all six messages of that kind.
+- The first beta could freeze when you traded items. The trade screens copy a description into a small buffer before
+  drawing it, and the longer English ran past its end. A test that shows every description through the game's own
+  routines stopped after 4 of 185. The copy now holds a short code instead of the text, and all 185 pass.
+- Skill names overlapped on the unit's skill page, because the two columns are narrower than the names. The short
+  names used there were cut down to fit. Some terrain names were too wide for the battle screen and are shorter too.
+- One class-change hint, for Ninja, was still in Japanese. It is nearly all kanji, so the scan for Japanese text had
+  taken it for data.
+- Just before the second beta, a look inside a save file showed that it stores unit names as the patch's own codes,
+  and the new build had renumbered them. A Goblin in an older save would have been called "Changes a unit's Bind
+  resistance." The codes for those names are now fixed.
 
 ## Doing it again
 

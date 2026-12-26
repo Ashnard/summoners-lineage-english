@@ -29,15 +29,15 @@ If the patcher rejects your ROM, compare it with these values:
 | | Japanese original | Patched |
 |---|---|---|
 | Size | 8,388,608 bytes | 16,777,216 bytes |
-| CRC32 | `9C534023` | `29EDF686` |
-| SHA-1 | `c7bda17313fdef597ccec98502e71c7e61281c9b` | `e57819edd52c41486fc5b292ea2ff8635bd67089` |
+| CRC32 | `9C534023` | `D499ED53` |
+| SHA-1 | `c7bda17313fdef597ccec98502e71c7e61281c9b` | `60b45adad79c70d3b645f03bde7eb2e83a10892b` |
 
 Start a new game: saves from the Japanese version have not been tested. To update, patch the original ROM again, not an
-already patched one.
+already patched one. In-game saves from an earlier beta are meant to keep working; emulator savestates are not.
 
 ## Status
 
-**Beta (v1.0-beta).** All the text and graphics we know of are translated, but nobody has played the whole
+**Beta (v1.0-beta2).** All the text and graphics we know of are translated, but nobody has played the whole
 game in English yet.
 
 | Part | Status |
@@ -45,9 +45,10 @@ game in English yet.
 | Story, menus, items, creature guide, graphics | Translated |
 | Opening, start of the first map, a versus battle, saving, item lists, fusing | Tested |
 | Scenes of all 48 story, arena and EX maps | Run by a test script; 98% of the text boxes seen |
+| Item, relic, ring and skill descriptions | All seen on screen |
 | Playing the maps from start to end | Not done |
 | Evolving a unit, the "SUCCESS" and "DEFEAT!" banners | Not seen in the game yet |
-| Two-system versus, trading, real hardware | Not tested (Mesen emulator only) |
+| Two-system versus, trading, real hardware | Not tested (Mesen emulator only); the trade screens' descriptions were run through the game's own code |
 
 Found a typo, cut-off text or a crash? Please [open an issue](../../issues) with a screenshot and the map or menu you were
 in.

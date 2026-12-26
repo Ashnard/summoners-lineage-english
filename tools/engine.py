@@ -131,7 +131,7 @@ draw_go:
 def install(put, u16, font, small, widths, expand, macros):
     """Write the engine. put(offset, bytes, expected) checks what it replaces."""
     syms = {"FONT": font, "SMALL": small, "WIDTHS": widths, "EXPAND": expand, "MACROS": macros,
-            "CODES": CODES, "GLYPHBUF": GLYPHBUF, "SPACE": CODE[" "]}
+            "CODES": CODES, "GLYPHBUF": GLYPHBUF}
     source = open(os.path.join(ROOT, "asm", "text.s"), encoding="utf-8").read()
     code, lab = thumb.assemble(source, 0x08000000 + BLITTER, syms)
     if BLITTER + len(code) > BLITTER_END:
@@ -214,7 +214,7 @@ def install(put, u16, font, small, widths, expand, macros):
         else:
             raise SystemExit(f"no right edge after {at:#x}")
 
-    # Word wrap for item descriptions (replaces "break every N characters").
+    # Line breaks for descriptions in the trade screens (replaces "break every 10 characters").
     ops(0x21F4, "push {r4,lr}\nbl WRAP\npop {r4}\npop {r0}\nbx r0".replace("WRAP", str(lab["wrap"])), "30b5031c")
 
     # Sprite text: each 12-pixel object shows a slice of the rendered string.

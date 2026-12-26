@@ -15,7 +15,7 @@
 287362	Water Terrain
 287396	Fire Terrain
 2873CA	Wind Terrain
-2873FE	Thunder Terrain
+2873FE	Thun. Terrain
 287432	Light Terrain
 287466	Dark Terrain
 28749A	Fighter M Rally
@@ -25,20 +25,20 @@
 28756A	Mage F Rally
 28759E	Thief Rally
 2875D2	Fairy Rally
-287606	Demi-human Rally
+287606	Demi Rally
 28763A	Beast Rally
 28766E	Giant Rally
 2876A2	Dragon Rally
 2876D6	Undead Rally
 28770A	Spirit Rally
 28773E	Construct Rally
-287772	Angel/Devil Rally
+287772	Ang/Dev Rally
 2877A6	Neutral Rally 1
 2877DA	Earth Rally 1
 28780E	Water Rally 1
 287842	Fire Rally 1
 287876	Wind Rally 1
-2878AA	Thunder Rally 1
+2878AA	Thun. Rally 1
 2878DE	Light Rally 1
 287912	Dark Rally 1
 287946	Neutral Rally 2
@@ -46,7 +46,7 @@
 2879AE	Water Rally 2
 2879E2	Fire Rally 2
 287A16	Wind Rally 2
-287A4A	Thunder Rally 2
+287A4A	Thun. Rally 2
 287A7E	Light Rally 2
 287AB2	Dark Rally 2
 287AE6	EXP Up 1
@@ -54,91 +54,91 @@
 287B4E	First Strike
 287B82	Double Attack
 287BB6	Attack All
-287BEA	Neutral Strike 1
-287C1E	Earth Strike 1
-287C52	Water Strike 1
-287C86	Fire Strike 1
-287CBA	Wind Strike 1
-287CEE	Thunder Strike 1
-287D22	Light Strike 1
-287D56	Dark Strike 1
-287D8A	Neutral Strike 2
-287DBE	Earth Strike 2
-287DF2	Water Strike 2
-287E26	Fire Strike 2
-287E5A	Wind Strike 2
-287E8E	Thunder Strike 2
-287EC2	Light Strike 2
-287EF6	Dark Strike 2
-287F2A	Fighter M Strike 1
-287F5E	Fighter F Strike 1
-287F92	Priest Strike 1
-287FC6	Mage M Strike 1
-287FFA	Mage F Strike 1
-28802E	Thief Strike 1
-288062	Fairy Strike 1
-288096	Demi-human Strike 1
-2880CA	Beast Strike 1
-2880FE	Giant Strike 1
-288132	Dragon Strike 1
-288166	Undead Strike 1
-28819A	Spirit Strike 1
-2881CE	Construct Strike 1
-288202	Angel/Devil Strike 1
-288236	Fighter M Strike 2
-28826A	Fighter F Strike 2
-28829E	Priest Strike 2
-2882D2	Mage M Strike 2
-288306	Mage F Strike 2
-28833A	Thief Strike 2
-28836E	Fairy Strike 2
-2883A2	Demi-human Strike 2
-2883D6	Beast Strike 2
-28840A	Giant Strike 2
-28843E	Dragon Strike 2
-288472	Undead Strike 2
-2884A6	Spirit Strike 2
-2884DA	Construct Strike 2
-28850E	Angel/Devil Strike 2
+287BEA	Neutral Hit 1
+287C1E	Earth Hit 1
+287C52	Water Hit 1
+287C86	Fire Hit 1
+287CBA	Wind Hit 1
+287CEE	Thunder Hit 1
+287D22	Light Hit 1
+287D56	Dark Hit 1
+287D8A	Neutral Hit 2
+287DBE	Earth Hit 2
+287DF2	Water Hit 2
+287E26	Fire Hit 2
+287E5A	Wind Hit 2
+287E8E	Thunder Hit 2
+287EC2	Light Hit 2
+287EF6	Dark Hit 2
+287F2A	Fighter M Hit 1
+287F5E	Fighter F Hit 1
+287F92	Priest Hit 1
+287FC6	Mage M Hit 1
+287FFA	Mage F Hit 1
+28802E	Thief Hit 1
+288062	Fairy Hit 1
+288096	Demi Hit 1
+2880CA	Beast Hit 1
+2880FE	Giant Hit 1
+288132	Dragon Hit 1
+288166	Undead Hit 1
+28819A	Spirit Hit 1
+2881CE	Construct Hit 1
+288202	Ang/Dev Hit 1
+288236	Fighter M Hit 2
+28826A	Fighter F Hit 2
+28829E	Priest Hit 2
+2882D2	Mage M Hit 2
+288306	Mage F Hit 2
+28833A	Thief Hit 2
+28836E	Fairy Hit 2
+2883A2	Demi Hit 2
+2883D6	Beast Hit 2
+28840A	Giant Hit 2
+28843E	Dragon Hit 2
+288472	Undead Hit 2
+2884A6	Spirit Hit 2
+2884DA	Construct Hit 2
+28850E	Ang/Dev Hit 2
 288542	Critical Up
 288576	Berserk
 2885AA	Transform
 2885DE	Back Attack
 288612	Group Fighter
 288646	Charge
-28867A	Neutral Rule Atk
+28867A	Neut. Rule Atk
 2886AE	Earth Rule Atk
 2886E2	Water Rule Atk
 288716	Fire Rule Atk
 28874A	Wind Rule Atk
-28877E	Thunder Rule Atk
+28877E	Thun. Rule Atk
 2887B2	Light Rule Atk
 2887E6	Dark Rule Atk
 28881A	Unarmed Boost
 28884E	Item x1.5
-288882	Neutral Death
-2888B6	Earth Death
-2888EA	Water Death
-28891E	Fire Death
-288952	Wind Death
-288986	Thunder Death
-2889BA	Light Death
-2889EE	Dark Death
-288A22	Fighter M Death
-288A56	Fighter F Death
-288A8A	Priest Death
-288ABE	Mage M Death
-288AF2	Mage F Death
-288B26	Thief Death
-288B5A	Fairy Death
-288B8E	Demi-human Death
-288BC2	Beast Death
-288BF6	Giant Death
-288C2A	Dragon Death
-288C5E	Undead Death
-288C92	Spirit Death
-288CC6	Construct Death
-288CFA	Angel/Devil Death
+288882	Neutral Kill
+2888B6	Earth Kill
+2888EA	Water Kill
+28891E	Fire Kill
+288952	Wind Kill
+288986	Thunder Kill
+2889BA	Light Kill
+2889EE	Dark Kill
+288A22	Fighter M Kill
+288A56	Fighter F Kill
+288A8A	Priest Kill
+288ABE	Mage M Kill
+288AF2	Mage F Kill
+288B26	Thief Kill
+288B5A	Fairy Kill
+288B8E	Demi-human Kill
+288BC2	Beast Kill
+288BF6	Giant Kill
+288C2A	Dragon Kill
+288C5E	Undead Kill
+288C92	Spirit Kill
+288CC6	Construct Kill
+288CFA	Angel/Devil Kill
 288D2E	Steal
 288D62	Rob
 288D96	Trapper
@@ -152,64 +152,64 @@
 288F36	Cure Paralysis
 288F6A	Ailment Up 1
 288F9E	Ailment Up 2
-288FD2	Neutral Ailment 1
+288FD2	Neut. Ailment 1
 289006	Earth Ailment 1
 28903A	Water Ailment 1
 28906E	Fire Ailment 1
 2890A2	Wind Ailment 1
-2890D6	Thunder Ailment 1
+2890D6	Thun. Ailment 1
 28910A	Light Ailment 1
 28913E	Dark Ailment 1
-289172	Neutral Ailment 2
+289172	Neut. Ailment 2
 2891A6	Earth Ailment 2
 2891DA	Water Ailment 2
 28920E	Fire Ailment 2
 289242	Wind Ailment 2
-289276	Thunder Ailment 2
+289276	Thun. Ailment 2
 2892AA	Light Ailment 2
 2892DE	Dark Ailment 2
 289312	Inflict Stone
 289346	Inflict Freeze
 28937A	Inflict Poison
 2893AE	Inflict Burn
-2893E2	Inflict Paralysis
+2893E2	Inflict Para.
 289416	Inflict Charm
-28944A	Inflict Confusion
+28944A	Inflict Conf.
 28947E	Inflict Bind
 2894B2	Inflict Sleep
 2894E6	Drain Blood
 28951A	Absorb
 28954E	Absorb Soul
-289582	Resist Neutral 1
+289582	Resist Neut. 1
 2895B6	Resist Earth 1
 2895EA	Resist Water 1
 28961E	Resist Fire 1
 289652	Resist Wind 1
-289686	Resist Thunder 1
+289686	Resist Thun. 1
 2896BA	Resist Light 1
 2896EE	Resist Dark 1
-289722	Resist Neutral 2
+289722	Resist Neut. 2
 289756	Resist Earth 2
 28978A	Resist Water 2
 2897BE	Resist Fire 2
 2897F2	Resist Wind 2
-289826	Resist Thunder 2
+289826	Resist Thun. 2
 28985A	Resist Light 2
 28988E	Resist Dark 2
 2898C2	Resist Stone
 2898F6	Resist Freeze
 28992A	Resist Poison
 28995E	Resist Burn
-289992	Resist Paralysis
+289992	Resist Para.
 2899C6	Resist Charm
-2899FA	Resist Confusion
+2899FA	Resist Conf.
 289A2E	Resist Bind
 289A62	Resist Sleep
 289A96	Resist Death
 289ACA	Resist Magic 1
 289AFE	Resist Magic 2
-289B32	Resist Physical 1
-289B66	Resist Physical 2
+289B32	Resist Phys. 1
+289B66	Resist Phys. 2
 289B9A	Evade
 289BCE	Protect
 289C02	Counter
@@ -222,26 +222,26 @@
 289D6E	Rebirth
 289DA2	Revive
 289DD6	Lone Defense
-289E0A	Neutral Rule Def
+289E0A	Neut. Rule Def
 289E3E	Earth Rule Def
 289E72	Water Rule Def
 289EA6	Fire Rule Def
 289EDA	Wind Rule Def
-289F0E	Thunder Rule Def
+289F0E	Thun. Rule Def
 289F42	Light Rule Def
 289F76	Dark Rule Def
 289FAA	Ranged Party
 289FDE	Ranged Area
 28A012	Ranged Atk 1
 28A046	Ranged Atk 2
-28A07A	Ranged Heal
-28A0AE	Ranged Greater Heal
-28A0E2	Ranged Full Heal
-28A116	Ranged Cure Stone
-28A14A	Ranged Cure Freeze
-28A17E	Ranged Cure Poison
-28A1B2	Ranged Cure Burn
-28A1E6	Ranged Cure Paralysis
+28A07A	Far Heal
+28A0AE	Far Great Heal
+28A0E2	Far Full Heal
+28A116	Far Cure Stone
+28A14A	Far Cure Frz.
+28A17E	Far Cure Psn.
+28A1B2	Far Cure Burn
+28A1E6	Far Cure Para.
 28A62A	Close Support
 28A65E	Full Support
 28A692	Neutral Warp

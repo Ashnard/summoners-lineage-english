@@ -7,7 +7,7 @@ import re
 import engine
 
 # group: (pixels per line, lines per page)
-BOXES = {"buffer": 1000, "script": (218, 3)}
+BOXES = {"buffer": 1000, "script": (218, 3), "trade": (120, 4)}
 TOKEN = re.compile(r"<[0-9A-FPE]{1,2}>|.", re.S)
 # Longest value of the names the formatter inserts (<90> is the hero).
 NAME_WIDTH = 48
@@ -43,6 +43,18 @@ def wrap(text, limit):
         if width(cur) > limit:
             raise LayoutError(f"word wider than {limit}px: {word!r}")
     return lines + [cur]
+
+
+def trade(first, second, joined):
+    """Item text for the narrow trade screens: ([first, second] with line breaks). The game puts the two
+    parts on separate lines for items and runs them together (joined) for materials."""
+    limit, rows = BOXES["trade"]
+    text = "\n".join(wrap(first + second, limit)) if joined else None
+    parts = [text[:len(first)], text[len(first):]] if joined else ["\n".join(wrap(t, limit)) for t in (first, second)]
+    lines = "".join(parts).count("\n") + 1 + (not joined)
+    if lines > rows:
+        raise LayoutError(f"{lines} lines in the trade screen, room for {rows}: {first!r}")
+    return parts
 
 
 def fit(text, entry):

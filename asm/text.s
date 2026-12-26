@@ -395,58 +395,19 @@ sl_done:
     bx r1
     .pool
 
-@ wrap(r0 source, r1 dest, r2 columns of 12 pixels): copy, breaking at spaces
+@ wrap(r0 source, r1 dest): copy, swapping each description macro for the one after it, which holds
+@ the same text with line breaks. The callers' buffers have room for 41 characters, so the text itself
+@ must never be copied here.
 wrap:
-    push {r4-r7,lr}
-    sub sp, #12
-    mov r5, r0
-    mov r7, r1
-    mov r6, #0
-    lsl r0, r2, #1
-    add r0, r2
-    lsl r0, r0, #2
-    str r0, [sp]            @ limit
-    mov r4, #0              @ width of the current line
-    str r4, [sp, #4]        @ last space
-wr_loop:
-    bl next
-    strh r3, [r7]
+    ldrh r3, [r0]
+    lsr r2, r3, #12
+    cmp r2, #14
+    bne wr_put
+    add r3, #1
+wr_put:
+    strh r3, [r1]
+    add r0, #2
+    add r1, #2
     cmp r3, #0
-    beq wr_done
-    ldr r0, =0xFF70
-    cmp r3, r0
-    beq wr_line
-    ldr r0, =SPACE
-    cmp r3, r0
-    bne wr_width
-    str r7, [sp, #4]
-    str r4, [sp, #8]
-wr_width:
-    mov r0, r3
-    bl advance
-    add r4, r0
-    add r7, #2
-    ldr r0, [sp]
-    cmp r4, r0
-    ble wr_loop
-    ldr r1, [sp, #4]
-    cmp r1, #0
-    beq wr_loop
-    ldr r0, =0xFF70
-    strh r0, [r1]
-    ldr r0, [sp, #8]
-    sub r4, r4, r0
-    mov r0, #0
-    str r0, [sp, #4]
-    b wr_loop
-wr_line:
-    add r7, #2
-    mov r4, #0
-    str r4, [sp, #4]
-    b wr_loop
-wr_done:
-    add sp, #12
-    pop {r4-r7}
-    pop {r0}
-    bx r0
-    .pool
+    bne wrap
+    bx lr

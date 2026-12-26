@@ -124,7 +124,7 @@ def strings(rom):
         text, end = decode(rom, addr)
         if u16(rom, addr - 2):  # still inside the previous string
             continue
-        if text and addr not in seen and "\n" in text and _is_jp(text):
+        if text and addr not in seen and "\n" in text and (_is_jp(text) or "以上" in text):
             out.append(Entry(addr, "cond", "macro", text, end, []))
     # 3. records with inline name fields
     for group, start, stride, count, fields in RECORDS:

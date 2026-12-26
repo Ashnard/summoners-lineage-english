@@ -13,7 +13,7 @@ import engine
 import graphics
 import rom as R
 from charset import FONT
-from layout import BOXES, LayoutError, fit
+from layout import BOXES, LayoutError, fit, trade
 
 ROOT = engine.ROOT
 SIZE = 0x1000000
@@ -88,6 +88,37 @@ def translate(entries, script, marker=False):
     return out, errors, missing
 
 
+def trade_texts(orig, texts):
+    """{address: text with line breaks} for the descriptions that the trade screens show."""
+    records = {name: (start, stride, count) for name, start, stride, count, _ in R.RECORDS}
+    out, errors = {}, []
+
+    def add(a, b, joined):
+        try:
+            parts = trade(texts.get(a, ""), texts.get(b, ""), joined)
+        except LayoutError as err:
+            errors.append(f"{a:06X}: {err}")
+            return
+        for addr, part in zip((a, b), parts):
+            if addr in texts and out.setdefault(addr, part) != part:
+                errors.append(f"{addr:06X}: needs two sets of line breaks")
+
+    start, stride, count = records["item"]
+    for rec in range(start, start + count * stride, stride):
+        add(R.u32(orig, rec + 0x4C) - R.BASE, R.u32(orig, rec + 0x50) - R.BASE, False)
+    start, stride, count = records["material"]
+    for rec in range(start, start + count * stride, stride):
+        add(rec + 0x24, rec + 0x4A, True)
+    return out, errors
+
+
+def saved_codes():
+    """{address: macro code} for names that end up in save files."""
+    with open(os.path.join(ROOT, "tools", "saved_codes.tsv"), encoding="utf-8") as f:
+        rows = [line.split("\t") for line in f.read().splitlines() if not line.startswith("#")]
+    return {int(addr, 16): int(code, 16) for code, addr in rows}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--rom", default=os.path.join(ROOT, "rom.gba"))
@@ -121,7 +152,7 @@ def main():
     entries = R.strings(orig)
     texts, errors, missing = translate(entries, load_script(), args.marker)
 
-    placed, macros = {}, []
+    placed, macros = {}, {}
 
     def place(codes):
         key = tuple(codes)
@@ -129,7 +160,27 @@ def main():
             placed[key] = append(b"".join(c.to_bytes(2, "little") for c in [*codes, 0]))
         return placed[key]
 
+    broken, bad = trade_texts(orig, texts)
+    errors += bad
     macro_index = {}
+    saved = saved_codes()
+    for addr, code in saved.items():
+        at = place(encode(texts[addr]))
+        if macros.setdefault(code, at) != at:
+            raise SystemExit(f"{addr:06X}: code {code:04X} already stands for another name")
+        macro_index.setdefault(at, code)
+    free = MACRO
+
+    def macro(at, parts):
+        """The code for a text, taking the first free run of codes if it is new."""
+        nonlocal free
+        if at not in macro_index:
+            while any(free + i in macros for i in range(len(parts))):
+                free += 1
+            macro_index[at] = free
+            macros.update((free + i, part) for i, part in enumerate(parts))
+        return macro_index[at]
+
     for e in entries:
         en = texts.get(e.addr)
         if en is None:
@@ -144,19 +195,23 @@ def main():
             for slot in e.slots:
                 put(slot, at, (R.BASE + e.addr).to_bytes(4, "little").hex())
             continue
-        if len(codes) * 2 + 2 > e.end - e.addr:
+        if e.addr in broken and (len(codes) * 2 + 2 > e.end - e.addr or broken[e.addr] != en):
+            # Two macros in a row: the text, then the same text with line breaks (see wrap in asm/text.s).
+            at = place(codes), place(encode(broken[e.addr]))
+            codes = [macro(at, at)]
+        elif len(codes) * 2 + 2 > e.end - e.addr:
             at = place(codes)
-            if at not in macro_index:
-                macro_index[at] = MACRO + len(macros)
-                macros.append(at)
-            codes = [macro_index[at]]
+            codes = [saved.get(e.addr) or macro(at, (at,))]
         put(e.addr, b"".join(c.to_bytes(2, "little") for c in [*codes, 0]))
-    if len(macros) > 0x1000:
-        raise SystemExit(f"{len(macros)} macros, the engine indexes 4096")
+    count = max(macros) + 1 - MACRO
+    if count > 0x1000:
+        raise SystemExit(f"{count} macros, the engine indexes 4096")
+    blank = place([])
+    table = [macros.get(MACRO + i, blank) for i in range(count)]
 
     font, small, widths, expand = engine.tables(orig)
     size = engine.install(put, lambda o: R.u16(orig, o), append(font), append(small), append(widths), append(expand),
-                          append(b"".join(m.to_bytes(4, "little") for m in macros)))
+                          append(b"".join(m.to_bytes(4, "little") for m in table)))
     pictures = graphics.install(orig, put, append)
 
     if errors or (missing and not args.marker):
